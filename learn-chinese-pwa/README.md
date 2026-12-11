@@ -45,10 +45,9 @@ The checked-in vocabulary file contains a small fallback set so the app can be e
 
 ## GitHub Pages deployment
 
-1. Create a GitHub repository and upload the contents of this folder to its root.
-2. In **Settings → Pages**, choose **GitHub Actions** as the deployment source.
-3. Push to `main` or run the workflow manually.
-4. The workflow installs dependencies, fetches the full HSK 1–3 vocabulary dataset with attribution, validates the packs, builds the PWA and deploys `dist/`.
+In this repository, the app is in `learn-chinese-pwa/` and the deploy workflow is at `.github/workflows/deploy.yml` in the repository root. In **Settings → Pages**, choose **GitHub Actions** as the deployment source. Push changes to `main` or run **Deploy Learn Chinese PWA** from the **Actions** tab. The workflow installs dependencies, fetches the full HSK 1–3 vocabulary dataset with attribution, validates the packs, builds the PWA and deploys `learn-chinese-pwa/dist/`.
+
+If you copy this app into another repository, copy the workflow to that repository's root `.github/workflows/` directory and update its app-folder paths if needed. GitHub only discovers Actions workflows stored under the repository root's `.github/workflows/`.
 
 GitHub Actions needs outbound access to `hearmandarin.com` during the build to refresh the full word bank. If that source is unavailable, the workflow fails instead of deploying an incomplete vocabulary bank. You can alternatively commit a legally obtained, correctly attributed dataset snapshot and adapt the workflow to skip fetching.
 

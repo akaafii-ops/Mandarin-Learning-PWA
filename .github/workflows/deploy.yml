@@ -3,6 +3,9 @@ name: Deploy Learn Chinese PWA
 on:
   push:
     branches: [main]
+    paths:
+      - ".github/workflows/deploy.yml"
+      - "learn-chinese-pwa/**"
   workflow_dispatch:
 
 permissions:
@@ -17,6 +20,9 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: learn-chinese-pwa
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -24,8 +30,10 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 20
+          cache: npm
+          cache-dependency-path: learn-chinese-pwa/package-lock.json
       - name: Install dependencies
-        run: npm install
+        run: npm ci
       - name: Fetch HSK 3.0 vocabulary (CC BY 4.0)
         run: npm run fetch:vocabulary
       - name: Validate and build
@@ -33,7 +41,7 @@ jobs:
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: dist
+          path: learn-chinese-pwa/dist
 
   deploy:
     environment:
