@@ -1,0 +1,54 @@
+{
+  "policy": "Use online sources as references. Import only material whose licence and terms permit reuse. Store source URL, access date, licence, attribution and review status with imported content. Do not scrape/copy proprietary course lessons or audio.",
+  "sources": [
+    {
+      "id": "official-hsk",
+      "name": "Chinese Proficiency Test / HSK syllabus",
+      "url": "https://www.chinesetest.cn/",
+      "use": "Level objectives, official exam information and standards",
+      "reuse": "Check publication permissions before reproducing syllabus content",
+      "status": "reference"
+    },
+    {
+      "id": "hsk-learning",
+      "name": "HSK Learning",
+      "url": "https://www.hsk-learning.com/",
+      "use": "Vocabulary lookup and example discovery",
+      "reuse": "Check site terms and underlying content rights; do not bulk-copy without permission",
+      "status": "reference"
+    },
+    {
+      "id": "chinese-grammar-wiki",
+      "name": "Chinese Grammar Wiki",
+      "url": "https://resources.allsetlearning.com/chinese/grammar/",
+      "use": "Grammar explanations and cross-checking",
+      "reuse": "Respect site licence and attribution requirements",
+      "status": "reference"
+    },
+    {
+      "id": "cc-cedict",
+      "name": "CC-CEDICT",
+      "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+      "use": "Dictionary lookup and vocabulary metadata",
+      "reuse": "Follow CC-CEDICT licence and attribution conditions",
+      "status": "reference"
+    },
+    {
+      "id": "wiktionary",
+      "name": "Wiktionary",
+      "url": "https://en.wiktionary.org/",
+      "use": "Etymology and dictionary cross-checking",
+      "reuse": "Check individual entry licences and attribution requirements",
+      "status": "reference"
+    },
+    {
+      "id": "hearmandarin-hsk30-vocabulary",
+      "name": "HearMandarin HSK 3.0 vocabulary dataset",
+      "url": "https://hearmandarin.com/datasets/",
+      "use": "Build-time HSK 3.0 Levels 1–3 vocabulary records, tone-marked pinyin and short English teaching glosses",
+      "reuse": "CC BY 4.0; attribute HearMandarin and link to dataset page. Dataset is derived from the official 2025 HSK examination syllabus.",
+      "status": "approved-for-import-with-attribution",
+      "lastChecked": "2026-12-11"
+    }
+  ]
+}

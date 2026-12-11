@@ -1,0 +1,957 @@
+{
+  "packId": "foundation",
+  "title": "FOUNDATION — progressive course",
+  "level": "foundation",
+  "standard": "HSK 3.0 (2025-11 examination syllabus)",
+  "contentType": "original guided lessons and practice checkpoints",
+  "units": [
+    {
+      "id": "foundation-unit-01",
+      "title": "Pinyin and the four tones",
+      "description": "Read pinyin syllables and hear the difference between Mandarin tones.",
+      "lessons": [
+        {
+          "id": "foundation-lesson-01",
+          "title": "Pinyin and the four tones",
+          "objectives": [
+            "Read pinyin syllables and hear the difference between Mandarin tones.",
+            "Recognise and pronounce 5 useful words",
+            "Use the target grammar in a short exchange",
+            "Listen for key words and understand a practical dialogue"
+          ],
+          "vocabulary": [
+            {
+              "id": "foundation-lesson-01-v1",
+              "hanzi": "妈",
+              "pinyin": "mā",
+              "meaning": "mother (tone 1 example)",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "foundation",
+                "pinyin and the four tones"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "妈"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "foundation-lesson-01-v2",
+              "hanzi": "麻",
+              "pinyin": "má",
+              "meaning": "hemp (tone 2 example)",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "foundation",
+                "pinyin and the four tones"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "麻"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "foundation-lesson-01-v3",
+              "hanzi": "马",
+              "pinyin": "mǎ",
+              "meaning": "horse (tone 3 example)",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "foundation",
+                "pinyin and the four tones"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "马"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "foundation-lesson-01-v4",
+              "hanzi": "骂",
+              "pinyin": "mà",
+              "meaning": "to scold (tone 4 example)",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "foundation",
+                "pinyin and the four tones"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "骂"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "foundation-lesson-01-v5",
+              "hanzi": "吗",
+              "pinyin": "ma",
+              "meaning": "question particle (neutral tone)",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "foundation",
+                "pinyin and the four tones"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "吗"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            }
+          ],
+          "grammar": [
+            {
+              "id": "foundation-lesson-01-grammar",
+              "title": "Mandarin has four main tones plus a neutral tone",
+              "explanation": "Mandarin has four main tones plus a neutral tone; tone changes meaning.",
+              "examples": [
+                "一声平，二声扬。",
+                "三声拐弯，四声降。",
+                "先听清楚，再慢慢说。"
+              ],
+              "level": "foundation",
+              "reviewed": true
+            }
+          ],
+          "dialogue": [
+            {
+              "id": "foundation-lesson-01-dialogue",
+              "title": "Pinyin and the four tones: practical conversation",
+              "turns": [
+                {
+                  "speaker": "A",
+                  "hanzi": "一声平，二声扬。",
+                  "pinyin": "",
+                  "translation": ""
+                },
+                {
+                  "speaker": "B",
+                  "hanzi": "三声拐弯，四声降。",
+                  "pinyin": "",
+                  "translation": ""
+                },
+                {
+                  "speaker": "A",
+                  "hanzi": "先听清楚，再慢慢说。",
+                  "pinyin": "",
+                  "translation": ""
+                },
+                {
+                  "speaker": "B",
+                  "hanzi": "声调不同，意思可能不同。",
+                  "pinyin": "",
+                  "translation": ""
+                }
+              ]
+            }
+          ],
+          "activities": [
+            {
+              "type": "multiple-choice",
+              "prompt": "Which Chinese word means “mother (tone 1 example)”?",
+              "options": [
+                "妈",
+                "马",
+                "骂",
+                "麻"
+              ],
+              "answer": "妈",
+              "explanation": "妈 (mā) means mother (tone 1 example)."
+            },
+            {
+              "type": "listen-and-select",
+              "prompt": "Listen to the Chinese word and choose what you hear.",
+              "audioText": "麻",
+              "options": [
+                "妈",
+                "马",
+                "骂",
+                "麻"
+              ],
+              "answer": "麻",
+              "explanation": "Listen for the tones and syllables in 麻 (má)."
+            },
+            {
+              "type": "multiple-choice",
+              "prompt": "What does 马 (mǎ) mean?",
+              "options": [
+                "hemp (tone 2 example)",
+                "horse (tone 3 example)",
+                "mother (tone 1 example)",
+                "to scold (tone 4 example)"
+              ],
+              "answer": "horse (tone 3 example)",
+              "explanation": "The meaning is horse (tone 3 example)."
+            },
+            {
+              "type": "listen-and-select",
+              "prompt": "Listen and identify the phrase.",
+              "audioText": "一声平，二声扬。",
+              "options": [
+                "一声平，二声扬。",
+                "三声拐弯，四声降。",
+                "先听清楚，再慢慢说。",
+                "声调不同，意思可能不同。"
+              ],
+              "answer": "一声平，二声扬。",
+              "explanation": "Listen to the whole phrase, not just one familiar syllable."
+            },
+            {
+              "type": "multiple-choice",
+              "prompt": "Which word belongs to this lesson: pinyin and the four tones?",
+              "options": [
+                "吗",
+                "天气",
+                "昨天",
+                "火车"
+              ],
+              "answer": "吗",
+              "explanation": "吗 means question particle (neutral tone)."
+            }
+          ],
+          "estimatedMinutes": 18,
+          "lessonType": "core",
+          "reviewSchedule": [
+            1,
+            3,
+            7,
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "id": "foundation-unit-02",
+      "title": "Initials and finals",
+      "description": "Recognise common initials and finals and combine them into syllables.",
+      "lessons": [
+        {
+          "id": "foundation-lesson-02",
+          "title": "Initials and finals",
+          "objectives": [
+            "Recognise common initials and finals and combine them into syllables.",
+            "Recognise and pronounce 5 useful words",
+            "Use the target grammar in a short exchange",
+            "Listen for key words and understand a practical dialogue"
+          ],
+          "vocabulary": [
+            {
+              "id": "foundation-lesson-02-v1",
+              "hanzi": "b",
+              "pinyin": "b",
+              "meaning": "initial sound b",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "foundation",
+                "initials and finals"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "b"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "foundation-lesson-02-v2",
+              "hanzi": "p",
+              "pinyin": "p",
+              "meaning": "initial sound p",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "foundation",
+                "initials and finals"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "p"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "foundation-lesson-02-v3",
+              "hanzi": "m",
+              "pinyin": "m",
+              "meaning": "initial sound m",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "foundation",
+                "initials and finals"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "m"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "foundation-lesson-02-v4",
+              "hanzi": "f",
+              "pinyin": "f",
+              "meaning": "initial sound f",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "foundation",
+                "initials and finals"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "f"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "foundation-lesson-02-v5",
+              "hanzi": "a",
+              "pinyin": "a",
+              "meaning": "final sound a",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "foundation",
+                "initials and finals"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "a"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            }
+          ],
+          "grammar": [
+            {
+              "id": "foundation-lesson-02-grammar",
+              "title": "A pinyin syllable is usually an initial plus a final, with a tone.",
+              "explanation": "A pinyin syllable is usually an initial plus a final, with a tone.",
+              "examples": [
+                "先读声母，再读韵母。",
+                "把声母和韵母合起来。",
+                "慢慢读，不要着急。"
+              ],
+              "level": "foundation",
+              "reviewed": true
+            }
+          ],
+          "dialogue": [
+            {
+              "id": "foundation-lesson-02-dialogue",
+              "title": "Initials and finals: practical conversation",
+              "turns": [
+                {
+                  "speaker": "A",
+                  "hanzi": "先读声母，再读韵母。",
+                  "pinyin": "",
+                  "translation": ""
+                },
+                {
+                  "speaker": "B",
+                  "hanzi": "把声母和韵母合起来。",
+                  "pinyin": "",
+                  "translation": ""
+                },
+                {
+                  "speaker": "A",
+                  "hanzi": "慢慢读，不要着急。",
+                  "pinyin": "",
+                  "translation": ""
+                },
+                {
+                  "speaker": "B",
+                  "hanzi": "多听几次，再跟着说。",
+                  "pinyin": "",
+                  "translation": ""
+                }
+              ]
+            }
+          ],
+          "activities": [
+            {
+              "type": "multiple-choice",
+              "prompt": "Which Chinese word means “initial sound b”?",
+              "options": [
+                "b",
+                "f",
+                "m",
+                "p"
+              ],
+              "answer": "b",
+              "explanation": "b (b) means initial sound b."
+            },
+            {
+              "type": "listen-and-select",
+              "prompt": "Listen to the Chinese word and choose what you hear.",
+              "audioText": "p",
+              "options": [
+                "b",
+                "f",
+                "m",
+                "p"
+              ],
+              "answer": "p",
+              "explanation": "Listen for the tones and syllables in p (p)."
+            },
+            {
+              "type": "multiple-choice",
+              "prompt": "What does m (m) mean?",
+              "options": [
+                "initial sound b",
+                "initial sound f",
+                "initial sound m",
+                "initial sound p"
+              ],
+              "answer": "initial sound m",
+              "explanation": "The meaning is initial sound m."
+            },
+            {
+              "type": "listen-and-select",
+              "prompt": "Listen and identify the phrase.",
+              "audioText": "先读声母，再读韵母。",
+              "options": [
+                "先读声母，再读韵母。",
+                "多听几次，再跟着说。",
+                "慢慢读，不要着急。",
+                "把声母和韵母合起来。"
+              ],
+              "answer": "先读声母，再读韵母。",
+              "explanation": "Listen to the whole phrase, not just one familiar syllable."
+            },
+            {
+              "type": "multiple-choice",
+              "prompt": "Which word belongs to this lesson: initials and finals?",
+              "options": [
+                "a",
+                "天气",
+                "昨天",
+                "火车"
+              ],
+              "answer": "a",
+              "explanation": "a means final sound a."
+            }
+          ],
+          "estimatedMinutes": 18,
+          "lessonType": "core",
+          "reviewSchedule": [
+            1,
+            3,
+            7,
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "id": "foundation-unit-03",
+      "title": "Tone changes and rhythm",
+      "description": "Notice common tone changes and speak in short rhythm groups.",
+      "lessons": [
+        {
+          "id": "foundation-lesson-03",
+          "title": "Tone changes and rhythm",
+          "objectives": [
+            "Notice common tone changes and speak in short rhythm groups.",
+            "Recognise and pronounce 5 useful words",
+            "Use the target grammar in a short exchange",
+            "Listen for key words and understand a practical dialogue"
+          ],
+          "vocabulary": [
+            {
+              "id": "foundation-lesson-03-v1",
+              "hanzi": "你好",
+              "pinyin": "nǐ hǎo",
+              "meaning": "hello",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "foundation",
+                "tone changes and rhythm"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "你好"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "foundation-lesson-03-v2",
+              "hanzi": "很好",
+              "pinyin": "hěn hǎo",
+              "meaning": "very good",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "foundation",
+                "tone changes and rhythm"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "很好"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "foundation-lesson-03-v3",
+              "hanzi": "不是",
+              "pinyin": "bú shì",
+              "meaning": "is not",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "foundation",
+                "tone changes and rhythm"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "不是"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "foundation-lesson-03-v4",
+              "hanzi": "一个",
+              "pinyin": "yí ge",
+              "meaning": "one; a",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "foundation",
+                "tone changes and rhythm"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "一个"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "foundation-lesson-03-v5",
+              "hanzi": "一点儿",
+              "pinyin": "yìdiǎnr",
+              "meaning": "a little",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "foundation",
+                "tone changes and rhythm"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "一点儿"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            }
+          ],
+          "grammar": [
+            {
+              "id": "foundation-lesson-03-grammar",
+              "title": "A third tone often changes before another third tone",
+              "explanation": "A third tone often changes before another third tone; 不 and 一 also change tone in context.",
+              "examples": [
+                "你好！你好吗？",
+                "我很好，谢谢。",
+                "这不是我的书。"
+              ],
+              "level": "foundation",
+              "reviewed": true
+            }
+          ],
+          "dialogue": [
+            {
+              "id": "foundation-lesson-03-dialogue",
+              "title": "Tone changes and rhythm: practical conversation",
+              "turns": [
+                {
+                  "speaker": "A",
+                  "hanzi": "你好！你好吗？",
+                  "pinyin": "",
+                  "translation": ""
+                },
+                {
+                  "speaker": "B",
+                  "hanzi": "我很好，谢谢。",
+                  "pinyin": "",
+                  "translation": ""
+                },
+                {
+                  "speaker": "A",
+                  "hanzi": "这不是我的书。",
+                  "pinyin": "",
+                  "translation": ""
+                },
+                {
+                  "speaker": "B",
+                  "hanzi": "我要一点儿水。",
+                  "pinyin": "",
+                  "translation": ""
+                }
+              ]
+            }
+          ],
+          "activities": [
+            {
+              "type": "multiple-choice",
+              "prompt": "Which Chinese word means “hello”?",
+              "options": [
+                "一个",
+                "不是",
+                "你好",
+                "很好"
+              ],
+              "answer": "你好",
+              "explanation": "你好 (nǐ hǎo) means hello."
+            },
+            {
+              "type": "listen-and-select",
+              "prompt": "Listen to the Chinese word and choose what you hear.",
+              "audioText": "很好",
+              "options": [
+                "一个",
+                "不是",
+                "你好",
+                "很好"
+              ],
+              "answer": "很好",
+              "explanation": "Listen for the tones and syllables in 很好 (hěn hǎo)."
+            },
+            {
+              "type": "multiple-choice",
+              "prompt": "What does 不是 (bú shì) mean?",
+              "options": [
+                "hello",
+                "is not",
+                "one; a",
+                "very good"
+              ],
+              "answer": "is not",
+              "explanation": "The meaning is is not."
+            },
+            {
+              "type": "listen-and-select",
+              "prompt": "Listen and identify the phrase.",
+              "audioText": "你好！你好吗？",
+              "options": [
+                "你好！你好吗？",
+                "我很好，谢谢。",
+                "我要一点儿水。",
+                "这不是我的书。"
+              ],
+              "answer": "你好！你好吗？",
+              "explanation": "Listen to the whole phrase, not just one familiar syllable."
+            },
+            {
+              "type": "multiple-choice",
+              "prompt": "Which word belongs to this lesson: tone changes and rhythm?",
+              "options": [
+                "一点儿",
+                "天气",
+                "昨天",
+                "火车"
+              ],
+              "answer": "一点儿",
+              "explanation": "一点儿 means a little."
+            }
+          ],
+          "estimatedMinutes": 18,
+          "lessonType": "core",
+          "reviewSchedule": [
+            1,
+            3,
+            7,
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "id": "foundation-unit-04",
+      "title": "Characters and radicals",
+      "description": "Understand that characters carry meaning and are built from components.",
+      "lessons": [
+        {
+          "id": "foundation-lesson-04",
+          "title": "Characters and radicals",
+          "objectives": [
+            "Understand that characters carry meaning and are built from components.",
+            "Recognise and pronounce 5 useful words",
+            "Use the target grammar in a short exchange",
+            "Listen for key words and understand a practical dialogue"
+          ],
+          "vocabulary": [
+            {
+              "id": "foundation-lesson-04-v1",
+              "hanzi": "人",
+              "pinyin": "rén",
+              "meaning": "person",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "foundation",
+                "characters and radicals"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "人"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "foundation-lesson-04-v2",
+              "hanzi": "口",
+              "pinyin": "kǒu",
+              "meaning": "mouth",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "foundation",
+                "characters and radicals"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "口"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "foundation-lesson-04-v3",
+              "hanzi": "日",
+              "pinyin": "rì",
+              "meaning": "sun; day",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "foundation",
+                "characters and radicals"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "日"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "foundation-lesson-04-v4",
+              "hanzi": "月",
+              "pinyin": "yuè",
+              "meaning": "moon; month",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "foundation",
+                "characters and radicals"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "月"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "foundation-lesson-04-v5",
+              "hanzi": "木",
+              "pinyin": "mù",
+              "meaning": "wood; tree",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "foundation",
+                "characters and radicals"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "木"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            }
+          ],
+          "grammar": [
+            {
+              "id": "foundation-lesson-04-grammar",
+              "title": "Characters are not alphabetic spellings",
+              "explanation": "Characters are not alphabetic spellings; learn common components and stroke direction.",
+              "examples": [
+                "这个字怎么读？",
+                "这个字读 rén。",
+                "它是什么意思？"
+              ],
+              "level": "foundation",
+              "reviewed": true
+            }
+          ],
+          "dialogue": [
+            {
+              "id": "foundation-lesson-04-dialogue",
+              "title": "Characters and radicals: practical conversation",
+              "turns": [
+                {
+                  "speaker": "A",
+                  "hanzi": "这个字怎么读？",
+                  "pinyin": "",
+                  "translation": ""
+                },
+                {
+                  "speaker": "B",
+                  "hanzi": "这个字读 rén。",
+                  "pinyin": "",
+                  "translation": ""
+                },
+                {
+                  "speaker": "A",
+                  "hanzi": "它是什么意思？",
+                  "pinyin": "",
+                  "translation": ""
+                },
+                {
+                  "speaker": "B",
+                  "hanzi": "意思是“人”。",
+                  "pinyin": "",
+                  "translation": ""
+                }
+              ]
+            }
+          ],
+          "activities": [
+            {
+              "type": "multiple-choice",
+              "prompt": "Which Chinese word means “person”?",
+              "options": [
+                "人",
+                "口",
+                "日",
+                "月"
+              ],
+              "answer": "人",
+              "explanation": "人 (rén) means person."
+            },
+            {
+              "type": "listen-and-select",
+              "prompt": "Listen to the Chinese word and choose what you hear.",
+              "audioText": "口",
+              "options": [
+                "人",
+                "口",
+                "日",
+                "月"
+              ],
+              "answer": "口",
+              "explanation": "Listen for the tones and syllables in 口 (kǒu)."
+            },
+            {
+              "type": "multiple-choice",
+              "prompt": "What does 日 (rì) mean?",
+              "options": [
+                "moon; month",
+                "mouth",
+                "person",
+                "sun; day"
+              ],
+              "answer": "sun; day",
+              "explanation": "The meaning is sun; day."
+            },
+            {
+              "type": "listen-and-select",
+              "prompt": "Listen and identify the phrase.",
+              "audioText": "这个字怎么读？",
+              "options": [
+                "它是什么意思？",
+                "意思是“人”。",
+                "这个字怎么读？",
+                "这个字读 rén。"
+              ],
+              "answer": "这个字怎么读？",
+              "explanation": "Listen to the whole phrase, not just one familiar syllable."
+            },
+            {
+              "type": "multiple-choice",
+              "prompt": "Which word belongs to this lesson: characters and radicals?",
+              "options": [
+                "天气",
+                "昨天",
+                "木",
+                "火车"
+              ],
+              "answer": "木",
+              "explanation": "木 means wood; tree."
+            }
+          ],
+          "estimatedMinutes": 18,
+          "lessonType": "core",
+          "reviewSchedule": [
+            1,
+            3,
+            7,
+            14
+          ]
+        }
+      ]
+    }
+  ]
+}

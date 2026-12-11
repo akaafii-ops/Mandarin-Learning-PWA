@@ -1,0 +1,10 @@
+{
+  "standard": "HSK 3.0",
+  "source": "https://www.chinesetest.cn/HSK?lang=en",
+  "note": "Practice blueprints are skill-training plans, not reproductions of official papers. Confirm current paper structure, timing and registration details with the test centre.",
+  "levels": [
+    { "level": 1, "cumulativeVocabulary": 300, "focus": ["listening", "reading"], "practice": ["sound and word recognition", "short everyday exchanges", "picture-to-word matching", "short notices and messages"] },
+    { "level": 2, "cumulativeVocabulary": 500, "focus": ["listening", "reading", "character recognition and writing foundations"], "practice": ["longer conversations", "time and sequence", "short paragraphs", "character components and word formation"] },
+    { "level": 3, "cumulativeVocabulary": 1000, "focus": ["listening", "reading", "writing", "speaking practice"], "practice": ["connected conversations", "short informational texts", "sentence construction", "guided speaking and description"] }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Learn Chinese course pack",
+  "type": "object",
+  "required": [
+    "packId",
+    "title",
+    "level",
+    "standard",
+    "units"
+  ],
+  "properties": {
+    "packId": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "level": {
+      "type": "string"
+    },
+    "standard": {
+      "type": "string"
+    },
+    "units": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "lessons"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "lessons": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "id",
+                "title",
+                "objectives",
+                "vocabulary",
+                "grammar",
+                "dialogue",
+                "activities"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "title": {
+                  "type": "string"
+                },
+                "objectives": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "vocabulary": {
+                  "type": "array"
+                },
+                "grammar": {
+                  "type": "array"
+                },
+                "dialogue": {
+                  "type": "array"
+                },
+                "activities": {
+                  "type": "array"
+                },
+                "estimatedMinutes": {
+                  "type": "integer",
+                  "minimum": 1
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

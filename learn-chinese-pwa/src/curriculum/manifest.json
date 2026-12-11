@@ -1,0 +1,47 @@
+{
+  "schemaVersion": "1.0.0",
+  "curriculumVersion": "2026.2",
+  "standard": {
+    "name": "HSK",
+    "version": "3.0 (2025-11 syllabus; verify current exam sitting)",
+    "note": "Keep legacy HSK 2.0 mappings as optional metadata when useful; do not mix vocabulary lists without labelling the standard."
+  },
+  "language": {
+    "learning": "zh-CN",
+    "instruction": "en"
+  },
+  "levels": [
+    {
+      "id": "foundation",
+      "title": "Mandarin Foundation",
+      "status": "active",
+      "pack": "foundation.json"
+    },
+    {
+      "id": "hsk1",
+      "title": "HSK 1",
+      "status": "active",
+      "pack": "hsk1.json"
+    },
+    {
+      "id": "hsk2",
+      "title": "HSK 2",
+      "status": "active",
+      "pack": "hsk2.json"
+    },
+    {
+      "id": "hsk3",
+      "title": "HSK 3",
+      "status": "active",
+      "pack": "hsk3.json"
+    }
+  ],
+  "contentPolicy": {
+    "sourceAttributionRequired": true,
+    "licenseMetadataRequired": true,
+    "copyProprietaryCourseContent": false,
+    "aiGeneratedContentRequiresReview": true,
+    "audio": "No bundled audio files. Use device/browser speech synthesis (zh-CN) and microphone speech recognition where supported."
+  },
+  "target": "HSK 3.0 Level 3: 1,000 cumulative vocabulary entries"
+}

@@ -1,0 +1,2874 @@
+{
+  "packId": "hsk2",
+  "title": "HSK2 — progressive course",
+  "level": "hsk2",
+  "standard": "HSK 3.0 (2025-11 examination syllabus)",
+  "contentType": "original guided lessons and practice checkpoints",
+  "units": [
+    {
+      "id": "hsk2-unit-01",
+      "title": "Daily routine and frequency",
+      "description": "Describe routines and how often you do things.",
+      "lessons": [
+        {
+          "id": "hsk2-lesson-01",
+          "title": "Daily routine and frequency",
+          "objectives": [
+            "Describe routines and how often you do things.",
+            "Recognise and pronounce 5 useful words",
+            "Use the target grammar in a short exchange",
+            "Listen for key words and understand a practical dialogue"
+          ],
+          "vocabulary": [
+            {
+              "id": "hsk2-lesson-01-v1",
+              "hanzi": "每天",
+              "pinyin": "měitiān",
+              "meaning": "every day",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk2",
+                "daily routine and frequency"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "每天"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "hsk2-lesson-01-v2",
+              "hanzi": "常常",
+              "pinyin": "chángcháng",
+              "meaning": "often",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk2",
+                "daily routine and frequency"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "常常"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "hsk2-lesson-01-v3",
+              "hanzi": "有时候",
+              "pinyin": "yǒushíhou",
+              "meaning": "sometimes",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk2",
+                "daily routine and frequency"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "有时候"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "hsk2-lesson-01-v4",
+              "hanzi": "早上",
+              "pinyin": "zǎoshang",
+              "meaning": "morning",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk2",
+                "daily routine and frequency"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "早上"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "hsk2-lesson-01-v5",
+              "hanzi": "晚上",
+              "pinyin": "wǎnshang",
+              "meaning": "evening",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk2",
+                "daily routine and frequency"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "晚上"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            }
+          ],
+          "grammar": [
+            {
+              "id": "hsk2-lesson-01-grammar",
+              "title": "常常/有时候 express frequency and usually precede the verb.",
+              "explanation": "常常/有时候 express frequency and usually precede the verb.",
+              "examples": [
+                "你每天几点起床？",
+                "我早上六点起床。",
+                "你晚上常常做什么？"
+              ],
+              "level": "hsk2",
+              "reviewed": true
+            }
+          ],
+          "dialogue": [
+            {
+              "id": "hsk2-lesson-01-dialogue",
+              "title": "Daily routine and frequency: practical conversation",
+              "turns": [
+                {
+                  "speaker": "A",
+                  "hanzi": "你每天几点起床？",
+                  "pinyin": "",
+                  "translation": ""
+                },
+                {
+                  "speaker": "B",
+                  "hanzi": "我早上六点起床。",
+                  "pinyin": "",
+                  "translation": ""
+                },
+                {
+                  "speaker": "A",
+                  "hanzi": "你晚上常常做什么？",
+                  "pinyin": "",
+                  "translation": ""
+                },
+                {
+                  "speaker": "B",
+                  "hanzi": "我有时候看书，有时候运动。",
+                  "pinyin": "",
+                  "translation": ""
+                }
+              ]
+            }
+          ],
+          "activities": [
+            {
+              "type": "multiple-choice",
+              "prompt": "Which Chinese word means “every day”?",
+              "options": [
+                "常常",
+                "早上",
+                "有时候",
+                "每天"
+              ],
+              "answer": "每天",
+              "explanation": "每天 (měitiān) means every day."
+            },
+            {
+              "type": "listen-and-select",
+              "prompt": "Listen to the Chinese word and choose what you hear.",
+              "audioText": "常常",
+              "options": [
+                "常常",
+                "早上",
+                "有时候",
+                "每天"
+              ],
+              "answer": "常常",
+              "explanation": "Listen for the tones and syllables in 常常 (chángcháng)."
+            },
+            {
+              "type": "multiple-choice",
+              "prompt": "What does 有时候 (yǒushíhou) mean?",
+              "options": [
+                "every day",
+                "morning",
+                "often",
+                "sometimes"
+              ],
+              "answer": "sometimes",
+              "explanation": "The meaning is sometimes."
+            },
+            {
+              "type": "listen-and-select",
+              "prompt": "Listen and identify the phrase.",
+              "audioText": "你每天几点起床？",
+              "options": [
+                "你晚上常常做什么？",
+                "你每天几点起床？",
+                "我早上六点起床。",
+                "我有时候看书，有时候运动。"
+              ],
+              "answer": "你每天几点起床？",
+              "explanation": "Listen to the whole phrase, not just one familiar syllable."
+            },
+            {
+              "type": "multiple-choice",
+              "prompt": "Which word belongs to this lesson: daily routine and frequency?",
+              "options": [
+                "天气",
+                "昨天",
+                "晚上",
+                "火车"
+              ],
+              "answer": "晚上",
+              "explanation": "晚上 means evening."
+            }
+          ],
+          "estimatedMinutes": 18,
+          "lessonType": "core",
+          "reviewSchedule": [
+            1,
+            3,
+            7,
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hsk2-unit-02",
+      "title": "Travel and transport",
+      "description": "Talk about transport, destinations and travel plans.",
+      "lessons": [
+        {
+          "id": "hsk2-lesson-02",
+          "title": "Travel and transport",
+          "objectives": [
+            "Talk about transport, destinations and travel plans.",
+            "Recognise and pronounce 5 useful words",
+            "Use the target grammar in a short exchange",
+            "Listen for key words and understand a practical dialogue"
+          ],
+          "vocabulary": [
+            {
+              "id": "hsk2-lesson-02-v1",
+              "hanzi": "火车",
+              "pinyin": "huǒchē",
+              "meaning": "train",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk2",
+                "travel and transport"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "火车"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "hsk2-lesson-02-v2",
+              "hanzi": "飞机",
+              "pinyin": "fēijī",
+              "meaning": "airplane",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk2",
+                "travel and transport"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "飞机"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "hsk2-lesson-02-v3",
+              "hanzi": "汽车",
+              "pinyin": "qìchē",
+              "meaning": "car",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk2",
+                "travel and transport"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "汽车"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "hsk2-lesson-02-v4",
+              "hanzi": "机场",
+              "pinyin": "jīchǎng",
+              "meaning": "airport",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk2",
+                "travel and transport"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "机场"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "hsk2-lesson-02-v5",
+              "hanzi": "旅行",
+              "pinyin": "lǚxíng",
+              "meaning": "to travel",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk2",
+                "travel and transport"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "旅行"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            }
+          ],
+          "grammar": [
+            {
+              "id": "hsk2-lesson-02-grammar",
+              "title": "坐 + transport means take/ride",
+              "explanation": "坐 + transport means take/ride; 从…到… marks from…to….",
+              "examples": [
+                "你怎么去机场？",
+                "我坐出租车去。",
+                "从这里到机场要多久？"
+              ],
+              "level": "hsk2",
+              "reviewed": true
+            }
+          ],
+          "dialogue": [
+            {
+              "id": "hsk2-lesson-02-dialogue",
+              "title": "Travel and transport: practical conversation",
+              "turns": [
+                {
+                  "speaker": "A",
+                  "hanzi": "你怎么去机场？",
+                  "pinyin": "",
+                  "translation": ""
+                },
+                {
+                  "speaker": "B",
+                  "hanzi": "我坐出租车去。",
+                  "pinyin": "",
+                  "translation": ""
+                },
+                {
+                  "speaker": "A",
+                  "hanzi": "从这里到机场要多久？",
+                  "pinyin": "",
+                  "translation": ""
+                },
+                {
+                  "speaker": "B",
+                  "hanzi": "大概四十分钟。",
+                  "pinyin": "",
+                  "translation": ""
+                }
+              ]
+            }
+          ],
+          "activities": [
+            {
+              "type": "multiple-choice",
+              "prompt": "Which Chinese word means “train”?",
+              "options": [
+                "机场",
+                "汽车",
+                "火车",
+                "飞机"
+              ],
+              "answer": "火车",
+              "explanation": "火车 (huǒchē) means train."
+            },
+            {
+              "type": "listen-and-select",
+              "prompt": "Listen to the Chinese word and choose what you hear.",
+              "audioText": "飞机",
+              "options": [
+                "机场",
+                "汽车",
+                "火车",
+                "飞机"
+              ],
+              "answer": "飞机",
+              "explanation": "Listen for the tones and syllables in 飞机 (fēijī)."
+            },
+            {
+              "type": "multiple-choice",
+              "prompt": "What does 汽车 (qìchē) mean?",
+              "options": [
+                "airplane",
+                "airport",
+                "car",
+                "train"
+              ],
+              "answer": "car",
+              "explanation": "The meaning is car."
+            },
+            {
+              "type": "listen-and-select",
+              "prompt": "Listen and identify the phrase.",
+              "audioText": "你怎么去机场？",
+              "options": [
+                "从这里到机场要多久？",
+                "你怎么去机场？",
+                "大概四十分钟。",
+                "我坐出租车去。"
+              ],
+              "answer": "你怎么去机场？",
+              "explanation": "Listen to the whole phrase, not just one familiar syllable."
+            },
+            {
+              "type": "multiple-choice",
+              "prompt": "Which word belongs to this lesson: travel and transport?",
+              "options": [
+                "天气",
+                "旅行",
+                "昨天",
+                "火车"
+              ],
+              "answer": "旅行",
+              "explanation": "旅行 means to travel."
+            }
+          ],
+          "estimatedMinutes": 18,
+          "lessonType": "core",
+          "reviewSchedule": [
+            1,
+            3,
+            7,
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hsk2-unit-03",
+      "title": "Health and body",
+      "description": "Describe simple symptoms and ask for help.",
+      "lessons": [
+        {
+          "id": "hsk2-lesson-03",
+          "title": "Health and body",
+          "objectives": [
+            "Describe simple symptoms and ask for help.",
+            "Recognise and pronounce 5 useful words",
+            "Use the target grammar in a short exchange",
+            "Listen for key words and understand a practical dialogue"
+          ],
+          "vocabulary": [
+            {
+              "id": "hsk2-lesson-03-v1",
+              "hanzi": "身体",
+              "pinyin": "shēntǐ",
+              "meaning": "body; health",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk2",
+                "health and body"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "身体"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "hsk2-lesson-03-v2",
+              "hanzi": "生病",
+              "pinyin": "shēngbìng",
+              "meaning": "to fall ill",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk2",
+                "health and body"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "生病"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "hsk2-lesson-03-v3",
+              "hanzi": "医生",
+              "pinyin": "yīshēng",
+              "meaning": "doctor",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk2",
+                "health and body"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "医生"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "hsk2-lesson-03-v4",
+              "hanzi": "药",
+              "pinyin": "yào",
+              "meaning": "medicine",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk2",
+                "health and body"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "药"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "hsk2-lesson-03-v5",
+              "hanzi": "休息",
+              "pinyin": "xiūxi",
+              "meaning": "to rest",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk2",
+                "health and body"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "休息"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            }
+          ],
+          "grammar": [
+            {
+              "id": "hsk2-lesson-03-grammar",
+              "title": "有点儿 softens a negative description",
+              "explanation": "有点儿 softens a negative description; 应该 gives advice.",
+              "examples": [
+                "你怎么了？",
+                "我有点儿不舒服。",
+                "你应该去看医生。"
+              ],
+              "level": "hsk2",
+              "reviewed": true
+            }
+          ],
+          "dialogue": [
+            {
+              "id": "hsk2-lesson-03-dialogue",
+              "title": "Health and body: practical conversation",
+              "turns": [
+                {
+                  "speaker": "A",
+                  "hanzi": "你怎么了？",
+                  "pinyin": "",
+                  "translation": ""
+                },
+                {
+                  "speaker": "B",
+                  "hanzi": "我有点儿不舒服。",
+                  "pinyin": "",
+                  "translation": ""
+                },
+                {
+                  "speaker": "A",
+                  "hanzi": "你应该去看医生。",
+                  "pinyin": "",
+                  "translation": ""
+                },
+                {
+                  "speaker": "B",
+                  "hanzi": "好，我先休息一下。",
+                  "pinyin": "",
+                  "translation": ""
+                }
+              ]
+            }
+          ],
+          "activities": [
+            {
+              "type": "multiple-choice",
+              "prompt": "Which Chinese word means “body; health”?",
+              "options": [
+                "医生",
+                "生病",
+                "药",
+                "身体"
+              ],
+              "answer": "身体",
+              "explanation": "身体 (shēntǐ) means body; health."
+            },
+            {
+              "type": "listen-and-select",
+              "prompt": "Listen to the Chinese word and choose what you hear.",
+              "audioText": "生病",
+              "options": [
+                "医生",
+                "生病",
+                "药",
+                "身体"
+              ],
+              "answer": "生病",
+              "explanation": "Listen for the tones and syllables in 生病 (shēngbìng)."
+            },
+            {
+              "type": "multiple-choice",
+              "prompt": "What does 医生 (yīshēng) mean?",
+              "options": [
+                "body; health",
+                "doctor",
+                "medicine",
+                "to fall ill"
+              ],
+              "answer": "doctor",
+              "explanation": "The meaning is doctor."
+            },
+            {
+              "type": "listen-and-select",
+              "prompt": "Listen and identify the phrase.",
+              "audioText": "你怎么了？",
+              "options": [
+                "你应该去看医生。",
+                "你怎么了？",
+                "好，我先休息一下。",
+                "我有点儿不舒服。"
+              ],
+              "answer": "你怎么了？",
+              "explanation": "Listen to the whole phrase, not just one familiar syllable."
+            },
+            {
+              "type": "multiple-choice",
+              "prompt": "Which word belongs to this lesson: health and body?",
+              "options": [
+                "休息",
+                "天气",
+                "昨天",
+                "火车"
+              ],
+              "answer": "休息",
+              "explanation": "休息 means to rest."
+            }
+          ],
+          "estimatedMinutes": 18,
+          "lessonType": "core",
+          "reviewSchedule": [
+            1,
+            3,
+            7,
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hsk2-unit-04",
+      "title": "Work and study",
+      "description": "Discuss work, study and ability.",
+      "lessons": [
+        {
+          "id": "hsk2-lesson-04",
+          "title": "Work and study",
+          "objectives": [
+            "Discuss work, study and ability.",
+            "Recognise and pronounce 5 useful words",
+            "Use the target grammar in a short exchange",
+            "Listen for key words and understand a practical dialogue"
+          ],
+          "vocabulary": [
+            {
+              "id": "hsk2-lesson-04-v1",
+              "hanzi": "工作",
+              "pinyin": "gōngzuò",
+              "meaning": "work; job",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk2",
+                "work and study"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "工作"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "hsk2-lesson-04-v2",
+              "hanzi": "学习",
+              "pinyin": "xuéxí",
+              "meaning": "to study",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk2",
+                "work and study"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "学习"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "hsk2-lesson-04-v3",
+              "hanzi": "考试",
+              "pinyin": "kǎoshì",
+              "meaning": "exam",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk2",
+                "work and study"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "考试"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "hsk2-lesson-04-v4",
+              "hanzi": "问题",
+              "pinyin": "wèntí",
+              "meaning": "question; problem",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk2",
+                "work and study"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "问题"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "hsk2-lesson-04-v5",
+              "hanzi": "帮助",
+              "pinyin": "bāngzhù",
+              "meaning": "to help",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk2",
+                "work and study"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "帮助"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            }
+          ],
+          "grammar": [
+            {
+              "id": "hsk2-lesson-04-grammar",
+              "title": "会 is learned ability",
+              "explanation": "会 is learned ability; 能 expresses possibility or permission.",
+              "examples": [
+                "你最近忙吗？",
+                "有一点儿，我要准备考试。",
+                "需要我帮助你吗？"
+              ],
+              "level": "hsk2",
+              "reviewed": true
+            }
+          ],
+          "dialogue": [
+            {
+              "id": "hsk2-lesson-04-dialogue",
+              "title": "Work and study: practical conversation",
+              "turns": [
+                {
+                  "speaker": "A",
+                  "hanzi": "你最近忙吗？",
+                  "pinyin": "",
+                  "translation": ""
+                },
+                {
+                  "speaker": "B",
+                  "hanzi": "有一点儿，我要准备考试。",
+                  "pinyin": "",
+                  "translation": ""
+                },
+                {
+                  "speaker": "A",
+                  "hanzi": "需要我帮助你吗？",
+                  "pinyin": "",
+                  "translation": ""
+                },
+                {
+                  "speaker": "B",
+                  "hanzi": "谢谢，我想先自己做。",
+                  "pinyin": "",
+                  "translation": ""
+                }
+              ]
+            }
+          ],
+          "activities": [
+            {
+              "type": "multiple-choice",
+              "prompt": "Which Chinese word means “work; job”?",
+              "options": [
+                "学习",
+                "工作",
+                "考试",
+                "问题"
+              ],
+              "answer": "工作",
+              "explanation": "工作 (gōngzuò) means work; job."
+            },
+            {
+              "type": "listen-and-select",
+              "prompt": "Listen to the Chinese word and choose what you hear.",
+              "audioText": "学习",
+              "options": [
+                "学习",
+                "工作",
+                "考试",
+                "问题"
+              ],
+              "answer": "学习",
+              "explanation": "Listen for the tones and syllables in 学习 (xuéxí)."
+            },
+            {
+              "type": "multiple-choice",
+              "prompt": "What does 考试 (kǎoshì) mean?",
+              "options": [
+                "exam",
+                "question; problem",
+                "to study",
+                "work; job"
+              ],
+              "answer": "exam",
+              "explanation": "The meaning is exam."
+            },
+            {
+              "type": "listen-and-select",
+              "prompt": "Listen and identify the phrase.",
+              "audioText": "你最近忙吗？",
+              "options": [
+                "你最近忙吗？",
+                "有一点儿，我要准备考试。",
+                "谢谢，我想先自己做。",
+                "需要我帮助你吗？"
+              ],
+              "answer": "你最近忙吗？",
+              "explanation": "Listen to the whole phrase, not just one familiar syllable."
+            },
+            {
+              "type": "multiple-choice",
+              "prompt": "Which word belongs to this lesson: work and study?",
+              "options": [
+                "天气",
+                "帮助",
+                "昨天",
+                "火车"
+              ],
+              "answer": "帮助",
+              "explanation": "帮助 means to help."
+            }
+          ],
+          "estimatedMinutes": 18,
+          "lessonType": "core",
+          "reviewSchedule": [
+            1,
+            3,
+            7,
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hsk2-unit-05",
+      "title": "Comparisons",
+      "description": "Compare people, objects and experiences.",
+      "lessons": [
+        {
+          "id": "hsk2-lesson-05",
+          "title": "Comparisons",
+          "objectives": [
+            "Compare people, objects and experiences.",
+            "Recognise and pronounce 5 useful words",
+            "Use the target grammar in a short exchange",
+            "Listen for key words and understand a practical dialogue"
+          ],
+          "vocabulary": [
+            {
+              "id": "hsk2-lesson-05-v1",
+              "hanzi": "比",
+              "pinyin": "bǐ",
+              "meaning": "than; compared with",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk2",
+                "comparisons"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "比"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "hsk2-lesson-05-v2",
+              "hanzi": "更",
+              "pinyin": "gèng",
+              "meaning": "even more",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk2",
+                "comparisons"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "更"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "hsk2-lesson-05-v3",
+              "hanzi": "高",
+              "pinyin": "gāo",
+              "meaning": "tall; high",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk2",
+                "comparisons"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "高"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "hsk2-lesson-05-v4",
+              "hanzi": "便宜",
+              "pinyin": "piányi",
+              "meaning": "cheap",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk2",
+                "comparisons"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "便宜"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "hsk2-lesson-05-v5",
+              "hanzi": "一样",
+              "pinyin": "yíyàng",
+              "meaning": "the same",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk2",
+                "comparisons"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "一样"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            }
+          ],
+          "grammar": [
+            {
+              "id": "hsk2-lesson-05-grammar",
+              "title": "A 比 B + adjective makes a comparison",
+              "explanation": "A 比 B + adjective makes a comparison; 没有 can express “not as…as”.",
+              "examples": [
+                "这件衣服怎么样？",
+                "这件比那件便宜。",
+                "颜色一样吗？"
+              ],
+              "level": "hsk2",
+              "reviewed": true
+            }
+          ],
+          "dialogue": [
+            {
+              "id": "hsk2-lesson-05-dialogue",
+              "title": "Comparisons: practical conversation",
+              "turns": [
+                {
+                  "speaker": "A",
+                  "hanzi": "这件衣服怎么样？",
+                  "pinyin": "",
+                  "translation": ""
+                },
+                {
+                  "speaker": "B",
+                  "hanzi": "这件比那件便宜。",
+                  "pinyin": "",
+                  "translation": ""
+                },
+                {
+                  "speaker": "A",
+                  "hanzi": "颜色一样吗？",
+                  "pinyin": "",
+                  "translation": ""
+                },
+                {
+                  "speaker": "B",
+                  "hanzi": "不一样，这件更好看。",
+                  "pinyin": "",
+                  "translation": ""
+                }
+              ]
+            }
+          ],
+          "activities": [
+            {
+              "type": "multiple-choice",
+              "prompt": "Which Chinese word means “than; compared with”?",
+              "options": [
+                "便宜",
+                "更",
+                "比",
+                "高"
+              ],
+              "answer": "比",
+              "explanation": "比 (bǐ) means than; compared with."
+            },
+            {
+              "type": "listen-and-select",
+              "prompt": "Listen to the Chinese word and choose what you hear.",
+              "audioText": "更",
+              "options": [
+                "便宜",
+                "更",
+                "比",
+                "高"
+              ],
+              "answer": "更",
+              "explanation": "Listen for the tones and syllables in 更 (gèng)."
+            },
+            {
+              "type": "multiple-choice",
+              "prompt": "What does 高 (gāo) mean?",
+              "options": [
+                "cheap",
+                "even more",
+                "tall; high",
+                "than; compared with"
+              ],
+              "answer": "tall; high",
+              "explanation": "The meaning is tall; high."
+            },
+            {
+              "type": "listen-and-select",
+              "prompt": "Listen and identify the phrase.",
+              "audioText": "这件衣服怎么样？",
+              "options": [
+                "不一样，这件更好看。",
+                "这件比那件便宜。",
+                "这件衣服怎么样？",
+                "颜色一样吗？"
+              ],
+              "answer": "这件衣服怎么样？",
+              "explanation": "Listen to the whole phrase, not just one familiar syllable."
+            },
+            {
+              "type": "multiple-choice",
+              "prompt": "Which word belongs to this lesson: comparisons?",
+              "options": [
+                "一样",
+                "天气",
+                "昨天",
+                "火车"
+              ],
+              "answer": "一样",
+              "explanation": "一样 means the same."
+            }
+          ],
+          "estimatedMinutes": 18,
+          "lessonType": "core",
+          "reviewSchedule": [
+            1,
+            3,
+            7,
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hsk2-unit-06",
+      "title": "Plans and invitations",
+      "description": "Make plans, invite someone and accept or decline.",
+      "lessons": [
+        {
+          "id": "hsk2-lesson-06",
+          "title": "Plans and invitations",
+          "objectives": [
+            "Make plans, invite someone and accept or decline.",
+            "Recognise and pronounce 5 useful words",
+            "Use the target grammar in a short exchange",
+            "Listen for key words and understand a practical dialogue"
+          ],
+          "vocabulary": [
+            {
+              "id": "hsk2-lesson-06-v1",
+              "hanzi": "打算",
+              "pinyin": "dǎsuàn",
+              "meaning": "to plan",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk2",
+                "plans and invitations"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "打算"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "hsk2-lesson-06-v2",
+              "hanzi": "准备",
+              "pinyin": "zhǔnbèi",
+              "meaning": "to prepare",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk2",
+                "plans and invitations"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "准备"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "hsk2-lesson-06-v3",
+              "hanzi": "一起",
+              "pinyin": "yìqǐ",
+              "meaning": "together",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk2",
+                "plans and invitations"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "一起"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "hsk2-lesson-06-v4",
+              "hanzi": "见面",
+              "pinyin": "jiànmiàn",
+              "meaning": "to meet",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk2",
+                "plans and invitations"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "见面"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "hsk2-lesson-06-v5",
+              "hanzi": "参加",
+              "pinyin": "cānjiā",
+              "meaning": "to attend; participate",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk2",
+                "plans and invitations"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "参加"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            }
+          ],
+          "grammar": [
+            {
+              "id": "hsk2-lesson-06-grammar",
+              "title": "想 expresses intention",
+              "explanation": "想 expresses intention; 一起 means together.",
+              "examples": [
+                "周末你有什么打算？",
+                "我打算去看电影。",
+                "我们一起去吧？"
+              ],
+              "level": "hsk2",
+              "reviewed": true
+            }
+          ],
+          "dialogue": [
+            {
+              "id": "hsk2-lesson-06-dialogue",
+              "title": "Plans and invitations: practical conversation",
+              "turns": [
+                {
+                  "speaker": "A",
+                  "hanzi": "周末你有什么打算？",
+                  "pinyin": "",
+                  "translation": ""
+                },
+                {
+                  "speaker": "B",
+                  "hanzi": "我打算去看电影。",
+                  "pinyin": "",
+                  "translation": ""
+                },
+                {
+                  "speaker": "A",
+                  "hanzi": "我们一起去吧？",
+                  "pinyin": "",
+                  "translation": ""
+                },
+                {
+                  "speaker": "B",
+                  "hanzi": "好啊，几点见面？",
+                  "pinyin": "",
+                  "translation": ""
+                }
+              ]
+            }
+          ],
+          "activities": [
+            {
+              "type": "multiple-choice",
+              "prompt": "Which Chinese word means “to plan”?",
+              "options": [
+                "一起",
+                "准备",
+                "打算",
+                "见面"
+              ],
+              "answer": "打算",
+              "explanation": "打算 (dǎsuàn) means to plan."
+            },
+            {
+              "type": "listen-and-select",
+              "prompt": "Listen to the Chinese word and choose what you hear.",
+              "audioText": "准备",
+              "options": [
+                "一起",
+                "准备",
+                "打算",
+                "见面"
+              ],
+              "answer": "准备",
+              "explanation": "Listen for the tones and syllables in 准备 (zhǔnbèi)."
+            },
+            {
+              "type": "multiple-choice",
+              "prompt": "What does 一起 (yìqǐ) mean?",
+              "options": [
+                "to meet",
+                "to plan",
+                "to prepare",
+                "together"
+              ],
+              "answer": "together",
+              "explanation": "The meaning is together."
+            },
+            {
+              "type": "listen-and-select",
+              "prompt": "Listen and identify the phrase.",
+              "audioText": "周末你有什么打算？",
+              "options": [
+                "周末你有什么打算？",
+                "好啊，几点见面？",
+                "我们一起去吧？",
+                "我打算去看电影。"
+              ],
+              "answer": "周末你有什么打算？",
+              "explanation": "Listen to the whole phrase, not just one familiar syllable."
+            },
+            {
+              "type": "multiple-choice",
+              "prompt": "Which word belongs to this lesson: plans and invitations?",
+              "options": [
+                "参加",
+                "天气",
+                "昨天",
+                "火车"
+              ],
+              "answer": "参加",
+              "explanation": "参加 means to attend; participate."
+            }
+          ],
+          "estimatedMinutes": 18,
+          "lessonType": "core",
+          "reviewSchedule": [
+            1,
+            3,
+            7,
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hsk2-unit-07",
+      "title": "Home and living",
+      "description": "Describe rooms, furniture and household activities.",
+      "lessons": [
+        {
+          "id": "hsk2-lesson-07",
+          "title": "Home and living",
+          "objectives": [
+            "Describe rooms, furniture and household activities.",
+            "Recognise and pronounce 5 useful words",
+            "Use the target grammar in a short exchange",
+            "Listen for key words and understand a practical dialogue"
+          ],
+          "vocabulary": [
+            {
+              "id": "hsk2-lesson-07-v1",
+              "hanzi": "房间",
+              "pinyin": "fángjiān",
+              "meaning": "room",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk2",
+                "home and living"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "房间"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "hsk2-lesson-07-v2",
+              "hanzi": "厨房",
+              "pinyin": "chúfáng",
+              "meaning": "kitchen",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk2",
+                "home and living"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "厨房"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "hsk2-lesson-07-v3",
+              "hanzi": "桌子",
+              "pinyin": "zhuōzi",
+              "meaning": "table",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk2",
+                "home and living"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "桌子"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "hsk2-lesson-07-v4",
+              "hanzi": "椅子",
+              "pinyin": "yǐzi",
+              "meaning": "chair",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk2",
+                "home and living"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "椅子"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "hsk2-lesson-07-v5",
+              "hanzi": "干净",
+              "pinyin": "gānjìng",
+              "meaning": "clean",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk2",
+                "home and living"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "干净"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            }
+          ],
+          "grammar": [
+            {
+              "id": "hsk2-lesson-07-grammar",
+              "title": "在 + verb can indicate an action in progress",
+              "explanation": "在 + verb can indicate an action in progress; 把 is introduced as a basic object-fronting pattern.",
+              "examples": [
+                "你的房间大吗？",
+                "不太大，但是很干净。",
+                "桌子在哪里？"
+              ],
+              "level": "hsk2",
+              "reviewed": true
+            }
+          ],
+          "dialogue": [
+            {
+              "id": "hsk2-lesson-07-dialogue",
+              "title": "Home and living: practical conversation",
+              "turns": [
+                {
+                  "speaker": "A",
+                  "hanzi": "你的房间大吗？",
+                  "pinyin": "",
+                  "translation": ""
+                },
+                {
+                  "speaker": "B",
+                  "hanzi": "不太大，但是很干净。",
+                  "pinyin": "",
+                  "translation": ""
+                },
+                {
+                  "speaker": "A",
+                  "hanzi": "桌子在哪里？",
+                  "pinyin": "",
+                  "translation": ""
+                },
+                {
+                  "speaker": "B",
+                  "hanzi": "在窗户旁边。",
+                  "pinyin": "",
+                  "translation": ""
+                }
+              ]
+            }
+          ],
+          "activities": [
+            {
+              "type": "multiple-choice",
+              "prompt": "Which Chinese word means “room”?",
+              "options": [
+                "厨房",
+                "房间",
+                "桌子",
+                "椅子"
+              ],
+              "answer": "房间",
+              "explanation": "房间 (fángjiān) means room."
+            },
+            {
+              "type": "listen-and-select",
+              "prompt": "Listen to the Chinese word and choose what you hear.",
+              "audioText": "厨房",
+              "options": [
+                "厨房",
+                "房间",
+                "桌子",
+                "椅子"
+              ],
+              "answer": "厨房",
+              "explanation": "Listen for the tones and syllables in 厨房 (chúfáng)."
+            },
+            {
+              "type": "multiple-choice",
+              "prompt": "What does 桌子 (zhuōzi) mean?",
+              "options": [
+                "chair",
+                "kitchen",
+                "room",
+                "table"
+              ],
+              "answer": "table",
+              "explanation": "The meaning is table."
+            },
+            {
+              "type": "listen-and-select",
+              "prompt": "Listen and identify the phrase.",
+              "audioText": "你的房间大吗？",
+              "options": [
+                "不太大，但是很干净。",
+                "你的房间大吗？",
+                "在窗户旁边。",
+                "桌子在哪里？"
+              ],
+              "answer": "你的房间大吗？",
+              "explanation": "Listen to the whole phrase, not just one familiar syllable."
+            },
+            {
+              "type": "multiple-choice",
+              "prompt": "Which word belongs to this lesson: home and living?",
+              "options": [
+                "天气",
+                "干净",
+                "昨天",
+                "火车"
+              ],
+              "answer": "干净",
+              "explanation": "干净 means clean."
+            }
+          ],
+          "estimatedMinutes": 18,
+          "lessonType": "core",
+          "reviewSchedule": [
+            1,
+            3,
+            7,
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hsk2-unit-08",
+      "title": "Past experiences",
+      "description": "Talk about completed actions and experiences.",
+      "lessons": [
+        {
+          "id": "hsk2-lesson-08",
+          "title": "Past experiences",
+          "objectives": [
+            "Talk about completed actions and experiences.",
+            "Recognise and pronounce 5 useful words",
+            "Use the target grammar in a short exchange",
+            "Listen for key words and understand a practical dialogue"
+          ],
+          "vocabulary": [
+            {
+              "id": "hsk2-lesson-08-v1",
+              "hanzi": "已经",
+              "pinyin": "yǐjīng",
+              "meaning": "already",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk2",
+                "past experiences"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "已经"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "hsk2-lesson-08-v2",
+              "hanzi": "刚才",
+              "pinyin": "gāngcái",
+              "meaning": "just now",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk2",
+                "past experiences"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "刚才"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "hsk2-lesson-08-v3",
+              "hanzi": "以前",
+              "pinyin": "yǐqián",
+              "meaning": "before; formerly",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk2",
+                "past experiences"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "以前"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "hsk2-lesson-08-v4",
+              "hanzi": "后来",
+              "pinyin": "hòulái",
+              "meaning": "later",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk2",
+                "past experiences"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "后来"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "hsk2-lesson-08-v5",
+              "hanzi": "开始",
+              "pinyin": "kāishǐ",
+              "meaning": "to begin",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk2",
+                "past experiences"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "开始"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            }
+          ],
+          "grammar": [
+            {
+              "id": "hsk2-lesson-08-grammar",
+              "title": "了 marks a completed change/action",
+              "explanation": "了 marks a completed change/action; 过 marks experience.",
+              "examples": [
+                "你去过北京吗？",
+                "去过一次。",
+                "你什么时候去的？"
+              ],
+              "level": "hsk2",
+              "reviewed": true
+            }
+          ],
+          "dialogue": [
+            {
+              "id": "hsk2-lesson-08-dialogue",
+              "title": "Past experiences: practical conversation",
+              "turns": [
+                {
+                  "speaker": "A",
+                  "hanzi": "你去过北京吗？",
+                  "pinyin": "",
+                  "translation": ""
+                },
+                {
+                  "speaker": "B",
+                  "hanzi": "去过一次。",
+                  "pinyin": "",
+                  "translation": ""
+                },
+                {
+                  "speaker": "A",
+                  "hanzi": "你什么时候去的？",
+                  "pinyin": "",
+                  "translation": ""
+                },
+                {
+                  "speaker": "B",
+                  "hanzi": "去年夏天去的。",
+                  "pinyin": "",
+                  "translation": ""
+                }
+              ]
+            }
+          ],
+          "activities": [
+            {
+              "type": "multiple-choice",
+              "prompt": "Which Chinese word means “already”?",
+              "options": [
+                "以前",
+                "刚才",
+                "后来",
+                "已经"
+              ],
+              "answer": "已经",
+              "explanation": "已经 (yǐjīng) means already."
+            },
+            {
+              "type": "listen-and-select",
+              "prompt": "Listen to the Chinese word and choose what you hear.",
+              "audioText": "刚才",
+              "options": [
+                "以前",
+                "刚才",
+                "后来",
+                "已经"
+              ],
+              "answer": "刚才",
+              "explanation": "Listen for the tones and syllables in 刚才 (gāngcái)."
+            },
+            {
+              "type": "multiple-choice",
+              "prompt": "What does 以前 (yǐqián) mean?",
+              "options": [
+                "already",
+                "before; formerly",
+                "just now",
+                "later"
+              ],
+              "answer": "before; formerly",
+              "explanation": "The meaning is before; formerly."
+            },
+            {
+              "type": "listen-and-select",
+              "prompt": "Listen and identify the phrase.",
+              "audioText": "你去过北京吗？",
+              "options": [
+                "你什么时候去的？",
+                "你去过北京吗？",
+                "去年夏天去的。",
+                "去过一次。"
+              ],
+              "answer": "你去过北京吗？",
+              "explanation": "Listen to the whole phrase, not just one familiar syllable."
+            },
+            {
+              "type": "multiple-choice",
+              "prompt": "Which word belongs to this lesson: past experiences?",
+              "options": [
+                "天气",
+                "开始",
+                "昨天",
+                "火车"
+              ],
+              "answer": "开始",
+              "explanation": "开始 means to begin."
+            }
+          ],
+          "estimatedMinutes": 18,
+          "lessonType": "core",
+          "reviewSchedule": [
+            1,
+            3,
+            7,
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hsk2-unit-09",
+      "title": "Shopping and services",
+      "description": "Handle a more detailed purchase or service request.",
+      "lessons": [
+        {
+          "id": "hsk2-lesson-09",
+          "title": "Shopping and services",
+          "objectives": [
+            "Handle a more detailed purchase or service request.",
+            "Recognise and pronounce 5 useful words",
+            "Use the target grammar in a short exchange",
+            "Listen for key words and understand a practical dialogue"
+          ],
+          "vocabulary": [
+            {
+              "id": "hsk2-lesson-09-v1",
+              "hanzi": "服务",
+              "pinyin": "fúwù",
+              "meaning": "service",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk2",
+                "shopping and services"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "服务"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "hsk2-lesson-09-v2",
+              "hanzi": "选择",
+              "pinyin": "xuǎnzé",
+              "meaning": "to choose",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk2",
+                "shopping and services"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "选择"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "hsk2-lesson-09-v3",
+              "hanzi": "尺寸",
+              "pinyin": "chǐcùn",
+              "meaning": "size",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk2",
+                "shopping and services"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "尺寸"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "hsk2-lesson-09-v4",
+              "hanzi": "颜色",
+              "pinyin": "yánsè",
+              "meaning": "colour",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk2",
+                "shopping and services"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "颜色"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "hsk2-lesson-09-v5",
+              "hanzi": "换",
+              "pinyin": "huàn",
+              "meaning": "to exchange",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk2",
+                "shopping and services"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "换"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            }
+          ],
+          "grammar": [
+            {
+              "id": "hsk2-lesson-09-grammar",
+              "title": "可以 asks permission/can",
+              "explanation": "可以 asks permission/can; 还是 offers a choice in questions.",
+              "examples": [
+                "这件有大一点儿的吗？",
+                "有，您要黑色还是蓝色？",
+                "可以试一下吗？"
+              ],
+              "level": "hsk2",
+              "reviewed": true
+            }
+          ],
+          "dialogue": [
+            {
+              "id": "hsk2-lesson-09-dialogue",
+              "title": "Shopping and services: practical conversation",
+              "turns": [
+                {
+                  "speaker": "A",
+                  "hanzi": "这件有大一点儿的吗？",
+                  "pinyin": "",
+                  "translation": ""
+                },
+                {
+                  "speaker": "B",
+                  "hanzi": "有，您要黑色还是蓝色？",
+                  "pinyin": "",
+                  "translation": ""
+                },
+                {
+                  "speaker": "A",
+                  "hanzi": "可以试一下吗？",
+                  "pinyin": "",
+                  "translation": ""
+                },
+                {
+                  "speaker": "B",
+                  "hanzi": "当然可以。",
+                  "pinyin": "",
+                  "translation": ""
+                }
+              ]
+            }
+          ],
+          "activities": [
+            {
+              "type": "multiple-choice",
+              "prompt": "Which Chinese word means “service”?",
+              "options": [
+                "尺寸",
+                "服务",
+                "选择",
+                "颜色"
+              ],
+              "answer": "服务",
+              "explanation": "服务 (fúwù) means service."
+            },
+            {
+              "type": "listen-and-select",
+              "prompt": "Listen to the Chinese word and choose what you hear.",
+              "audioText": "选择",
+              "options": [
+                "尺寸",
+                "服务",
+                "选择",
+                "颜色"
+              ],
+              "answer": "选择",
+              "explanation": "Listen for the tones and syllables in 选择 (xuǎnzé)."
+            },
+            {
+              "type": "multiple-choice",
+              "prompt": "What does 尺寸 (chǐcùn) mean?",
+              "options": [
+                "colour",
+                "service",
+                "size",
+                "to choose"
+              ],
+              "answer": "size",
+              "explanation": "The meaning is size."
+            },
+            {
+              "type": "listen-and-select",
+              "prompt": "Listen and identify the phrase.",
+              "audioText": "这件有大一点儿的吗？",
+              "options": [
+                "可以试一下吗？",
+                "当然可以。",
+                "有，您要黑色还是蓝色？",
+                "这件有大一点儿的吗？"
+              ],
+              "answer": "这件有大一点儿的吗？",
+              "explanation": "Listen to the whole phrase, not just one familiar syllable."
+            },
+            {
+              "type": "multiple-choice",
+              "prompt": "Which word belongs to this lesson: shopping and services?",
+              "options": [
+                "天气",
+                "换",
+                "昨天",
+                "火车"
+              ],
+              "answer": "换",
+              "explanation": "换 means to exchange."
+            }
+          ],
+          "estimatedMinutes": 18,
+          "lessonType": "core",
+          "reviewSchedule": [
+            1,
+            3,
+            7,
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hsk2-unit-10",
+      "title": "Opinions and reasons",
+      "description": "Give opinions and simple reasons.",
+      "lessons": [
+        {
+          "id": "hsk2-lesson-10",
+          "title": "Opinions and reasons",
+          "objectives": [
+            "Give opinions and simple reasons.",
+            "Recognise and pronounce 5 useful words",
+            "Use the target grammar in a short exchange",
+            "Listen for key words and understand a practical dialogue"
+          ],
+          "vocabulary": [
+            {
+              "id": "hsk2-lesson-10-v1",
+              "hanzi": "觉得",
+              "pinyin": "juéde",
+              "meaning": "to feel; think",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk2",
+                "opinions and reasons"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "觉得"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "hsk2-lesson-10-v2",
+              "hanzi": "因为",
+              "pinyin": "yīnwèi",
+              "meaning": "because",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk2",
+                "opinions and reasons"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "因为"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "hsk2-lesson-10-v3",
+              "hanzi": "所以",
+              "pinyin": "suǒyǐ",
+              "meaning": "therefore",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk2",
+                "opinions and reasons"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "所以"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "hsk2-lesson-10-v4",
+              "hanzi": "重要",
+              "pinyin": "zhòngyào",
+              "meaning": "important",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk2",
+                "opinions and reasons"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "重要"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "hsk2-lesson-10-v5",
+              "hanzi": "容易",
+              "pinyin": "róngyì",
+              "meaning": "easy",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk2",
+                "opinions and reasons"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "容易"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            }
+          ],
+          "grammar": [
+            {
+              "id": "hsk2-lesson-10-grammar",
+              "title": "因为…所以… links a reason and result",
+              "explanation": "因为…所以… links a reason and result; 觉得 introduces an opinion.",
+              "examples": [
+                "你觉得中文难吗？",
+                "有一点儿难。",
+                "为什么还要学习？"
+              ],
+              "level": "hsk2",
+              "reviewed": true
+            }
+          ],
+          "dialogue": [
+            {
+              "id": "hsk2-lesson-10-dialogue",
+              "title": "Opinions and reasons: practical conversation",
+              "turns": [
+                {
+                  "speaker": "A",
+                  "hanzi": "你觉得中文难吗？",
+                  "pinyin": "",
+                  "translation": ""
+                },
+                {
+                  "speaker": "B",
+                  "hanzi": "有一点儿难。",
+                  "pinyin": "",
+                  "translation": ""
+                },
+                {
+                  "speaker": "A",
+                  "hanzi": "为什么还要学习？",
+                  "pinyin": "",
+                  "translation": ""
+                },
+                {
+                  "speaker": "B",
+                  "hanzi": "因为很有意思，所以我想继续。",
+                  "pinyin": "",
+                  "translation": ""
+                }
+              ]
+            }
+          ],
+          "activities": [
+            {
+              "type": "multiple-choice",
+              "prompt": "Which Chinese word means “to feel; think”?",
+              "options": [
+                "因为",
+                "所以",
+                "觉得",
+                "重要"
+              ],
+              "answer": "觉得",
+              "explanation": "觉得 (juéde) means to feel; think."
+            },
+            {
+              "type": "listen-and-select",
+              "prompt": "Listen to the Chinese word and choose what you hear.",
+              "audioText": "因为",
+              "options": [
+                "因为",
+                "所以",
+                "觉得",
+                "重要"
+              ],
+              "answer": "因为",
+              "explanation": "Listen for the tones and syllables in 因为 (yīnwèi)."
+            },
+            {
+              "type": "multiple-choice",
+              "prompt": "What does 所以 (suǒyǐ) mean?",
+              "options": [
+                "because",
+                "important",
+                "therefore",
+                "to feel; think"
+              ],
+              "answer": "therefore",
+              "explanation": "The meaning is therefore."
+            },
+            {
+              "type": "listen-and-select",
+              "prompt": "Listen and identify the phrase.",
+              "audioText": "你觉得中文难吗？",
+              "options": [
+                "为什么还要学习？",
+                "你觉得中文难吗？",
+                "因为很有意思，所以我想继续。",
+                "有一点儿难。"
+              ],
+              "answer": "你觉得中文难吗？",
+              "explanation": "Listen to the whole phrase, not just one familiar syllable."
+            },
+            {
+              "type": "multiple-choice",
+              "prompt": "Which word belongs to this lesson: opinions and reasons?",
+              "options": [
+                "天气",
+                "容易",
+                "昨天",
+                "火车"
+              ],
+              "answer": "容易",
+              "explanation": "容易 means easy."
+            }
+          ],
+          "estimatedMinutes": 18,
+          "lessonType": "core",
+          "reviewSchedule": [
+            1,
+            3,
+            7,
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hsk2-unit-checkpoint",
+      "title": "Exam preparation",
+      "description": "Mixed listening and vocabulary checkpoint.",
+      "lessons": [
+        {
+          "id": "hsk2-checkpoint-mock",
+          "title": "HSK2 mixed checkpoint",
+          "objectives": [
+            "Review the HSK2 guided course",
+            "Practise listening and word recognition",
+            "Identify vocabulary gaps before moving on"
+          ],
+          "vocabulary": [
+            {
+              "id": "hsk2-exam-v1",
+              "hanzi": "每天",
+              "pinyin": "měitiān",
+              "meaning": "every day",
+              "audio": {
+                "type": "device-tts",
+                "text": "每天"
+              }
+            },
+            {
+              "id": "hsk2-exam-v2",
+              "hanzi": "常常",
+              "pinyin": "chángcháng",
+              "meaning": "often",
+              "audio": {
+                "type": "device-tts",
+                "text": "常常"
+              }
+            },
+            {
+              "id": "hsk2-exam-v3",
+              "hanzi": "有时候",
+              "pinyin": "yǒushíhou",
+              "meaning": "sometimes",
+              "audio": {
+                "type": "device-tts",
+                "text": "有时候"
+              }
+            },
+            {
+              "id": "hsk2-exam-v4",
+              "hanzi": "早上",
+              "pinyin": "zǎoshang",
+              "meaning": "morning",
+              "audio": {
+                "type": "device-tts",
+                "text": "早上"
+              }
+            },
+            {
+              "id": "hsk2-exam-v5",
+              "hanzi": "晚上",
+              "pinyin": "wǎnshang",
+              "meaning": "evening",
+              "audio": {
+                "type": "device-tts",
+                "text": "晚上"
+              }
+            },
+            {
+              "id": "hsk2-exam-v6",
+              "hanzi": "火车",
+              "pinyin": "huǒchē",
+              "meaning": "train",
+              "audio": {
+                "type": "device-tts",
+                "text": "火车"
+              }
+            },
+            {
+              "id": "hsk2-exam-v7",
+              "hanzi": "飞机",
+              "pinyin": "fēijī",
+              "meaning": "airplane",
+              "audio": {
+                "type": "device-tts",
+                "text": "飞机"
+              }
+            },
+            {
+              "id": "hsk2-exam-v8",
+              "hanzi": "汽车",
+              "pinyin": "qìchē",
+              "meaning": "car",
+              "audio": {
+                "type": "device-tts",
+                "text": "汽车"
+              }
+            },
+            {
+              "id": "hsk2-exam-v9",
+              "hanzi": "机场",
+              "pinyin": "jīchǎng",
+              "meaning": "airport",
+              "audio": {
+                "type": "device-tts",
+                "text": "机场"
+              }
+            },
+            {
+              "id": "hsk2-exam-v10",
+              "hanzi": "旅行",
+              "pinyin": "lǚxíng",
+              "meaning": "to travel",
+              "audio": {
+                "type": "device-tts",
+                "text": "旅行"
+              }
+            },
+            {
+              "id": "hsk2-exam-v11",
+              "hanzi": "身体",
+              "pinyin": "shēntǐ",
+              "meaning": "body; health",
+              "audio": {
+                "type": "device-tts",
+                "text": "身体"
+              }
+            },
+            {
+              "id": "hsk2-exam-v12",
+              "hanzi": "生病",
+              "pinyin": "shēngbìng",
+              "meaning": "to fall ill",
+              "audio": {
+                "type": "device-tts",
+                "text": "生病"
+              }
+            },
+            {
+              "id": "hsk2-exam-v13",
+              "hanzi": "医生",
+              "pinyin": "yīshēng",
+              "meaning": "doctor",
+              "audio": {
+                "type": "device-tts",
+                "text": "医生"
+              }
+            },
+            {
+              "id": "hsk2-exam-v14",
+              "hanzi": "药",
+              "pinyin": "yào",
+              "meaning": "medicine",
+              "audio": {
+                "type": "device-tts",
+                "text": "药"
+              }
+            },
+            {
+              "id": "hsk2-exam-v15",
+              "hanzi": "休息",
+              "pinyin": "xiūxi",
+              "meaning": "to rest",
+              "audio": {
+                "type": "device-tts",
+                "text": "休息"
+              }
+            },
+            {
+              "id": "hsk2-exam-v16",
+              "hanzi": "工作",
+              "pinyin": "gōngzuò",
+              "meaning": "work; job",
+              "audio": {
+                "type": "device-tts",
+                "text": "工作"
+              }
+            },
+            {
+              "id": "hsk2-exam-v17",
+              "hanzi": "学习",
+              "pinyin": "xuéxí",
+              "meaning": "to study",
+              "audio": {
+                "type": "device-tts",
+                "text": "学习"
+              }
+            },
+            {
+              "id": "hsk2-exam-v18",
+              "hanzi": "考试",
+              "pinyin": "kǎoshì",
+              "meaning": "exam",
+              "audio": {
+                "type": "device-tts",
+                "text": "考试"
+              }
+            },
+            {
+              "id": "hsk2-exam-v19",
+              "hanzi": "问题",
+              "pinyin": "wèntí",
+              "meaning": "question; problem",
+              "audio": {
+                "type": "device-tts",
+                "text": "问题"
+              }
+            },
+            {
+              "id": "hsk2-exam-v20",
+              "hanzi": "帮助",
+              "pinyin": "bāngzhù",
+              "meaning": "to help",
+              "audio": {
+                "type": "device-tts",
+                "text": "帮助"
+              }
+            }
+          ],
+          "grammar": [
+            {
+              "title": "Mixed-level review",
+              "explanation": "Use the grammar patterns from this level. Read the prompt carefully and listen for the whole word, including its tone.",
+              "examples": [
+                "你每天几点起床？",
+                "你怎么去机场？",
+                "你怎么了？"
+              ]
+            }
+          ],
+          "dialogue": [
+            {
+              "title": "Checkpoint instructions",
+              "turns": [
+                {
+                  "speaker": "A",
+                  "hanzi": "请听清楚，再选择正确的答案。"
+                },
+                {
+                  "speaker": "B",
+                  "hanzi": "我准备好了。"
+                }
+              ]
+            }
+          ],
+          "activities": [
+            {
+              "type": "listen-and-select",
+              "prompt": "Listening checkpoint: choose the word you hear.",
+              "audioText": "每天",
+              "options": [
+                "早上",
+                "晚上",
+                "有时候",
+                "每天"
+              ],
+              "answer": "每天",
+              "explanation": "每天 (měitiān) means every day."
+            },
+            {
+              "type": "listen-and-select",
+              "prompt": "Listening checkpoint: choose the word you hear.",
+              "audioText": "常常",
+              "options": [
+                "常常",
+                "早上",
+                "晚上",
+                "火车"
+              ],
+              "answer": "常常",
+              "explanation": "常常 (chángcháng) means often."
+            },
+            {
+              "type": "listen-and-select",
+              "prompt": "Listening checkpoint: choose the word you hear.",
+              "audioText": "有时候",
+              "options": [
+                "晚上",
+                "有时候",
+                "火车",
+                "飞机"
+              ],
+              "answer": "有时候",
+              "explanation": "有时候 (yǒushíhou) means sometimes."
+            },
+            {
+              "type": "listen-and-select",
+              "prompt": "Listening checkpoint: choose the word you hear.",
+              "audioText": "早上",
+              "options": [
+                "早上",
+                "汽车",
+                "火车",
+                "飞机"
+              ],
+              "answer": "早上",
+              "explanation": "早上 (zǎoshang) means morning."
+            },
+            {
+              "type": "listen-and-select",
+              "prompt": "Listening checkpoint: choose the word you hear.",
+              "audioText": "晚上",
+              "options": [
+                "晚上",
+                "机场",
+                "汽车",
+                "飞机"
+              ],
+              "answer": "晚上",
+              "explanation": "晚上 (wǎnshang) means evening."
+            },
+            {
+              "type": "multiple-choice",
+              "prompt": "Choose the meaning of 火车 (huǒchē).",
+              "options": [
+                "airport",
+                "car",
+                "to travel",
+                "train"
+              ],
+              "answer": "train",
+              "explanation": "火车 means train."
+            },
+            {
+              "type": "multiple-choice",
+              "prompt": "Choose the meaning of 飞机 (fēijī).",
+              "options": [
+                "airplane",
+                "airport",
+                "body; health",
+                "to travel"
+              ],
+              "answer": "airplane",
+              "explanation": "飞机 means airplane."
+            },
+            {
+              "type": "multiple-choice",
+              "prompt": "Choose the meaning of 汽车 (qìchē).",
+              "options": [
+                "body; health",
+                "car",
+                "to fall ill",
+                "to travel"
+              ],
+              "answer": "car",
+              "explanation": "汽车 means car."
+            },
+            {
+              "type": "multiple-choice",
+              "prompt": "Choose the meaning of 机场 (jīchǎng).",
+              "options": [
+                "airport",
+                "body; health",
+                "doctor",
+                "to fall ill"
+              ],
+              "answer": "airport",
+              "explanation": "机场 means airport."
+            },
+            {
+              "type": "multiple-choice",
+              "prompt": "Choose the meaning of 旅行 (lǚxíng).",
+              "options": [
+                "doctor",
+                "medicine",
+                "to fall ill",
+                "to travel"
+              ],
+              "answer": "to travel",
+              "explanation": "旅行 means to travel."
+            },
+            {
+              "type": "multiple-choice",
+              "prompt": "Choose the correct word: 我___中文。",
+              "options": [
+                "学习",
+                "昨天",
+                "桌子",
+                "机场"
+              ],
+              "answer": "学习",
+              "explanation": "学习 means to study; 我学习中文 means I study Chinese."
+            },
+            {
+              "type": "multiple-choice",
+              "prompt": "Choose the correct word: 因为下雨，___我不出去。",
+              "options": [
+                "所以",
+                "但是",
+                "还是",
+                "已经"
+              ],
+              "answer": "所以",
+              "explanation": "因为…所以… links a reason and its result."
+            },
+            {
+              "type": "multiple-choice",
+              "prompt": "Choose the correct word: 这本书___那本书贵。",
+              "options": [
+                "比",
+                "从",
+                "给",
+                "在"
+              ],
+              "answer": "比",
+              "explanation": "A 比 B + adjective compares two things."
+            },
+            {
+              "type": "multiple-choice",
+              "prompt": "Choose the correct word: 我___去过北京。",
+              "options": [
+                "以前",
+                "马上",
+                "正在",
+                "如果"
+              ],
+              "answer": "以前",
+              "explanation": "以前 means before or formerly."
+            },
+            {
+              "type": "multiple-choice",
+              "prompt": "Choose the correct connector: ___你每天练习，中文就会进步。",
+              "options": [
+                "只要",
+                "虽然",
+                "因为",
+                "或者"
+              ],
+              "answer": "只要",
+              "explanation": "只要…就… expresses a sufficient condition."
+            },
+            {
+              "type": "multiple-choice",
+              "prompt": "阅读理解：上个星期，王先生去了上海。他坐火车去，住在朋友家。他们一起吃饭，也参观了一个博物馆。王先生觉得这次旅行很有意思。\n\n王先生什么时候去上海？",
+              "options": [
+                "上个星期",
+                "去年",
+                "明天",
+                "今天"
+              ],
+              "answer": "上个星期",
+              "explanation": "The passage begins 上个星期."
+            },
+            {
+              "type": "multiple-choice",
+              "prompt": "阅读理解：上个星期，王先生去了上海。他坐火车去，住在朋友家。他们一起吃饭，也参观了一个博物馆。王先生觉得这次旅行很有意思。\n\n王先生怎么去上海？",
+              "options": [
+                "坐飞机",
+                "坐火车",
+                "开车",
+                "坐公共汽车"
+              ],
+              "answer": "坐火车",
+              "explanation": "The passage says 他坐火车去."
+            },
+            {
+              "type": "multiple-choice",
+              "prompt": "阅读理解：上个星期，王先生去了上海。他坐火车去，住在朋友家。他们一起吃饭，也参观了一个博物馆。王先生觉得这次旅行很有意思。\n\n他住在哪里？",
+              "options": [
+                "酒店",
+                "朋友家",
+                "学校",
+                "办公室"
+              ],
+              "answer": "朋友家",
+              "explanation": "The passage says 住在朋友家."
+            },
+            {
+              "type": "multiple-choice",
+              "prompt": "阅读理解：上个星期，王先生去了上海。他坐火车去，住在朋友家。他们一起吃饭，也参观了一个博物馆。王先生觉得这次旅行很有意思。\n\n他们参观了什么？",
+              "options": [
+                "一个公园",
+                "一个学校",
+                "一个博物馆",
+                "一个商店"
+              ],
+              "answer": "一个博物馆",
+              "explanation": "The passage says 参观了一个博物馆."
+            },
+            {
+              "type": "multiple-choice",
+              "prompt": "阅读理解：上个星期，王先生去了上海。他坐火车去，住在朋友家。他们一起吃饭，也参观了一个博物馆。王先生觉得这次旅行很有意思。\n\n王先生觉得旅行怎么样？",
+              "options": [
+                "没有意思",
+                "很累",
+                "很有意思",
+                "很贵"
+              ],
+              "answer": "很有意思",
+              "explanation": "The passage says 觉得这次旅行很有意思."
+            }
+          ],
+          "estimatedMinutes": 25,
+          "lessonType": "checkpoint",
+          "examBlueprint": "practice-only; not an official examination paper",
+          "readingPassage": "上个星期，王先生去了上海。他坐火车去，住在朋友家。他们一起吃饭，也参观了一个博物馆。王先生觉得这次旅行很有意思。"
+        }
+      ]
+    }
+  ]
+}

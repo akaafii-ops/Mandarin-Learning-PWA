@@ -1,0 +1,2874 @@
+{
+  "packId": "hsk3",
+  "title": "HSK3 — progressive course",
+  "level": "hsk3",
+  "standard": "HSK 3.0 (2025-11 examination syllabus)",
+  "contentType": "original guided lessons and practice checkpoints",
+  "units": [
+    {
+      "id": "hsk3-unit-01",
+      "title": "Explaining a process",
+      "description": "Explain steps and sequence clearly.",
+      "lessons": [
+        {
+          "id": "hsk3-lesson-01",
+          "title": "Explaining a process",
+          "objectives": [
+            "Explain steps and sequence clearly.",
+            "Recognise and pronounce 5 useful words",
+            "Use the target grammar in a short exchange",
+            "Listen for key words and understand a practical dialogue"
+          ],
+          "vocabulary": [
+            {
+              "id": "hsk3-lesson-01-v1",
+              "hanzi": "首先",
+              "pinyin": "shǒuxiān",
+              "meaning": "first of all",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk3",
+                "explaining a process"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "首先"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "hsk3-lesson-01-v2",
+              "hanzi": "然后",
+              "pinyin": "ránhòu",
+              "meaning": "then",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk3",
+                "explaining a process"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "然后"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "hsk3-lesson-01-v3",
+              "hanzi": "最后",
+              "pinyin": "zuìhòu",
+              "meaning": "finally",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk3",
+                "explaining a process"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "最后"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "hsk3-lesson-01-v4",
+              "hanzi": "过程",
+              "pinyin": "guòchéng",
+              "meaning": "process",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk3",
+                "explaining a process"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "过程"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "hsk3-lesson-01-v5",
+              "hanzi": "完成",
+              "pinyin": "wánchéng",
+              "meaning": "to complete",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk3",
+                "explaining a process"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "完成"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            }
+          ],
+          "grammar": [
+            {
+              "id": "hsk3-lesson-01-grammar",
+              "title": "先…然后…最后… structures a sequence.",
+              "explanation": "先…然后…最后… structures a sequence.",
+              "examples": [
+                "这个工作怎么做？",
+                "首先准备材料，然后检查数据。",
+                "最后呢？"
+              ],
+              "level": "hsk3",
+              "reviewed": true
+            }
+          ],
+          "dialogue": [
+            {
+              "id": "hsk3-lesson-01-dialogue",
+              "title": "Explaining a process: practical conversation",
+              "turns": [
+                {
+                  "speaker": "A",
+                  "hanzi": "这个工作怎么做？",
+                  "pinyin": "",
+                  "translation": ""
+                },
+                {
+                  "speaker": "B",
+                  "hanzi": "首先准备材料，然后检查数据。",
+                  "pinyin": "",
+                  "translation": ""
+                },
+                {
+                  "speaker": "A",
+                  "hanzi": "最后呢？",
+                  "pinyin": "",
+                  "translation": ""
+                },
+                {
+                  "speaker": "B",
+                  "hanzi": "最后把结果发给经理。",
+                  "pinyin": "",
+                  "translation": ""
+                }
+              ]
+            }
+          ],
+          "activities": [
+            {
+              "type": "multiple-choice",
+              "prompt": "Which Chinese word means “first of all”?",
+              "options": [
+                "最后",
+                "然后",
+                "过程",
+                "首先"
+              ],
+              "answer": "首先",
+              "explanation": "首先 (shǒuxiān) means first of all."
+            },
+            {
+              "type": "listen-and-select",
+              "prompt": "Listen to the Chinese word and choose what you hear.",
+              "audioText": "然后",
+              "options": [
+                "最后",
+                "然后",
+                "过程",
+                "首先"
+              ],
+              "answer": "然后",
+              "explanation": "Listen for the tones and syllables in 然后 (ránhòu)."
+            },
+            {
+              "type": "multiple-choice",
+              "prompt": "What does 最后 (zuìhòu) mean?",
+              "options": [
+                "finally",
+                "first of all",
+                "process",
+                "then"
+              ],
+              "answer": "finally",
+              "explanation": "The meaning is finally."
+            },
+            {
+              "type": "listen-and-select",
+              "prompt": "Listen and identify the phrase.",
+              "audioText": "这个工作怎么做？",
+              "options": [
+                "最后呢？",
+                "最后把结果发给经理。",
+                "这个工作怎么做？",
+                "首先准备材料，然后检查数据。"
+              ],
+              "answer": "这个工作怎么做？",
+              "explanation": "Listen to the whole phrase, not just one familiar syllable."
+            },
+            {
+              "type": "multiple-choice",
+              "prompt": "Which word belongs to this lesson: explaining a process?",
+              "options": [
+                "天气",
+                "完成",
+                "昨天",
+                "火车"
+              ],
+              "answer": "完成",
+              "explanation": "完成 means to complete."
+            }
+          ],
+          "estimatedMinutes": 18,
+          "lessonType": "core",
+          "reviewSchedule": [
+            1,
+            3,
+            7,
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hsk3-unit-02",
+      "title": "Workplace communication",
+      "description": "Discuss responsibilities and workplace coordination.",
+      "lessons": [
+        {
+          "id": "hsk3-lesson-02",
+          "title": "Workplace communication",
+          "objectives": [
+            "Discuss responsibilities and workplace coordination.",
+            "Recognise and pronounce 5 useful words",
+            "Use the target grammar in a short exchange",
+            "Listen for key words and understand a practical dialogue"
+          ],
+          "vocabulary": [
+            {
+              "id": "hsk3-lesson-02-v1",
+              "hanzi": "负责",
+              "pinyin": "fùzé",
+              "meaning": "to be responsible for",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk3",
+                "workplace communication"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "负责"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "hsk3-lesson-02-v2",
+              "hanzi": "部门",
+              "pinyin": "bùmén",
+              "meaning": "department",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk3",
+                "workplace communication"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "部门"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "hsk3-lesson-02-v3",
+              "hanzi": "会议",
+              "pinyin": "huìyì",
+              "meaning": "meeting",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk3",
+                "workplace communication"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "会议"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "hsk3-lesson-02-v4",
+              "hanzi": "安排",
+              "pinyin": "ānpái",
+              "meaning": "to arrange",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk3",
+                "workplace communication"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "安排"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "hsk3-lesson-02-v5",
+              "hanzi": "联系",
+              "pinyin": "liánxì",
+              "meaning": "to contact",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk3",
+                "workplace communication"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "联系"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            }
+          ],
+          "grammar": [
+            {
+              "id": "hsk3-lesson-02-grammar",
+              "title": "除了…以外… adds information",
+              "explanation": "除了…以外… adds information; 对…负责 means be responsible for.",
+              "examples": [
+                "谁负责这个项目？",
+                "工程部门负责。",
+                "会议安排好了吗？"
+              ],
+              "level": "hsk3",
+              "reviewed": true
+            }
+          ],
+          "dialogue": [
+            {
+              "id": "hsk3-lesson-02-dialogue",
+              "title": "Workplace communication: practical conversation",
+              "turns": [
+                {
+                  "speaker": "A",
+                  "hanzi": "谁负责这个项目？",
+                  "pinyin": "",
+                  "translation": ""
+                },
+                {
+                  "speaker": "B",
+                  "hanzi": "工程部门负责。",
+                  "pinyin": "",
+                  "translation": ""
+                },
+                {
+                  "speaker": "A",
+                  "hanzi": "会议安排好了吗？",
+                  "pinyin": "",
+                  "translation": ""
+                },
+                {
+                  "speaker": "B",
+                  "hanzi": "安排好了，我会联系大家。",
+                  "pinyin": "",
+                  "translation": ""
+                }
+              ]
+            }
+          ],
+          "activities": [
+            {
+              "type": "multiple-choice",
+              "prompt": "Which Chinese word means “to be responsible for”?",
+              "options": [
+                "会议",
+                "安排",
+                "负责",
+                "部门"
+              ],
+              "answer": "负责",
+              "explanation": "负责 (fùzé) means to be responsible for."
+            },
+            {
+              "type": "listen-and-select",
+              "prompt": "Listen to the Chinese word and choose what you hear.",
+              "audioText": "部门",
+              "options": [
+                "会议",
+                "安排",
+                "负责",
+                "部门"
+              ],
+              "answer": "部门",
+              "explanation": "Listen for the tones and syllables in 部门 (bùmén)."
+            },
+            {
+              "type": "multiple-choice",
+              "prompt": "What does 会议 (huìyì) mean?",
+              "options": [
+                "department",
+                "meeting",
+                "to arrange",
+                "to be responsible for"
+              ],
+              "answer": "meeting",
+              "explanation": "The meaning is meeting."
+            },
+            {
+              "type": "listen-and-select",
+              "prompt": "Listen and identify the phrase.",
+              "audioText": "谁负责这个项目？",
+              "options": [
+                "会议安排好了吗？",
+                "安排好了，我会联系大家。",
+                "工程部门负责。",
+                "谁负责这个项目？"
+              ],
+              "answer": "谁负责这个项目？",
+              "explanation": "Listen to the whole phrase, not just one familiar syllable."
+            },
+            {
+              "type": "multiple-choice",
+              "prompt": "Which word belongs to this lesson: workplace communication?",
+              "options": [
+                "天气",
+                "昨天",
+                "火车",
+                "联系"
+              ],
+              "answer": "联系",
+              "explanation": "联系 means to contact."
+            }
+          ],
+          "estimatedMinutes": 18,
+          "lessonType": "core",
+          "reviewSchedule": [
+            1,
+            3,
+            7,
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hsk3-unit-03",
+      "title": "News and information",
+      "description": "Understand reports, notices and information.",
+      "lessons": [
+        {
+          "id": "hsk3-lesson-03",
+          "title": "News and information",
+          "objectives": [
+            "Understand reports, notices and information.",
+            "Recognise and pronounce 5 useful words",
+            "Use the target grammar in a short exchange",
+            "Listen for key words and understand a practical dialogue"
+          ],
+          "vocabulary": [
+            {
+              "id": "hsk3-lesson-03-v1",
+              "hanzi": "消息",
+              "pinyin": "xiāoxi",
+              "meaning": "news; message",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk3",
+                "news and information"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "消息"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "hsk3-lesson-03-v2",
+              "hanzi": "新闻",
+              "pinyin": "xīnwén",
+              "meaning": "news",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk3",
+                "news and information"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "新闻"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "hsk3-lesson-03-v3",
+              "hanzi": "报道",
+              "pinyin": "bàodào",
+              "meaning": "report",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk3",
+                "news and information"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "报道"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "hsk3-lesson-03-v4",
+              "hanzi": "根据",
+              "pinyin": "gēnjù",
+              "meaning": "according to",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk3",
+                "news and information"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "根据"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "hsk3-lesson-03-v5",
+              "hanzi": "发生",
+              "pinyin": "fāshēng",
+              "meaning": "to happen",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk3",
+                "news and information"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "发生"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            }
+          ],
+          "grammar": [
+            {
+              "id": "hsk3-lesson-03-grammar",
+              "title": "According to / source framing: 根据 + source",
+              "explanation": "According to / source framing: 根据 + source; 被 introduces a passive construction.",
+              "examples": [
+                "你看到今天的新闻了吗？",
+                "看到了，报道说发生了一件重要的事。",
+                "消息可靠吗？"
+              ],
+              "level": "hsk3",
+              "reviewed": true
+            }
+          ],
+          "dialogue": [
+            {
+              "id": "hsk3-lesson-03-dialogue",
+              "title": "News and information: practical conversation",
+              "turns": [
+                {
+                  "speaker": "A",
+                  "hanzi": "你看到今天的新闻了吗？",
+                  "pinyin": "",
+                  "translation": ""
+                },
+                {
+                  "speaker": "B",
+                  "hanzi": "看到了，报道说发生了一件重要的事。",
+                  "pinyin": "",
+                  "translation": ""
+                },
+                {
+                  "speaker": "A",
+                  "hanzi": "消息可靠吗？",
+                  "pinyin": "",
+                  "translation": ""
+                },
+                {
+                  "speaker": "B",
+                  "hanzi": "根据官方通知，应该可靠。",
+                  "pinyin": "",
+                  "translation": ""
+                }
+              ]
+            }
+          ],
+          "activities": [
+            {
+              "type": "multiple-choice",
+              "prompt": "Which Chinese word means “news; message”?",
+              "options": [
+                "报道",
+                "新闻",
+                "根据",
+                "消息"
+              ],
+              "answer": "消息",
+              "explanation": "消息 (xiāoxi) means news; message."
+            },
+            {
+              "type": "listen-and-select",
+              "prompt": "Listen to the Chinese word and choose what you hear.",
+              "audioText": "新闻",
+              "options": [
+                "报道",
+                "新闻",
+                "根据",
+                "消息"
+              ],
+              "answer": "新闻",
+              "explanation": "Listen for the tones and syllables in 新闻 (xīnwén)."
+            },
+            {
+              "type": "multiple-choice",
+              "prompt": "What does 报道 (bàodào) mean?",
+              "options": [
+                "according to",
+                "news",
+                "news; message",
+                "report"
+              ],
+              "answer": "report",
+              "explanation": "The meaning is report."
+            },
+            {
+              "type": "listen-and-select",
+              "prompt": "Listen and identify the phrase.",
+              "audioText": "你看到今天的新闻了吗？",
+              "options": [
+                "你看到今天的新闻了吗？",
+                "根据官方通知，应该可靠。",
+                "消息可靠吗？",
+                "看到了，报道说发生了一件重要的事。"
+              ],
+              "answer": "你看到今天的新闻了吗？",
+              "explanation": "Listen to the whole phrase, not just one familiar syllable."
+            },
+            {
+              "type": "multiple-choice",
+              "prompt": "Which word belongs to this lesson: news and information?",
+              "options": [
+                "发生",
+                "天气",
+                "昨天",
+                "火车"
+              ],
+              "answer": "发生",
+              "explanation": "发生 means to happen."
+            }
+          ],
+          "estimatedMinutes": 18,
+          "lessonType": "core",
+          "reviewSchedule": [
+            1,
+            3,
+            7,
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hsk3-unit-04",
+      "title": "Problems and solutions",
+      "description": "Describe a problem, causes and possible solutions.",
+      "lessons": [
+        {
+          "id": "hsk3-lesson-04",
+          "title": "Problems and solutions",
+          "objectives": [
+            "Describe a problem, causes and possible solutions.",
+            "Recognise and pronounce 5 useful words",
+            "Use the target grammar in a short exchange",
+            "Listen for key words and understand a practical dialogue"
+          ],
+          "vocabulary": [
+            {
+              "id": "hsk3-lesson-04-v1",
+              "hanzi": "解决",
+              "pinyin": "jiějué",
+              "meaning": "to solve",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk3",
+                "problems and solutions"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "解决"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "hsk3-lesson-04-v2",
+              "hanzi": "办法",
+              "pinyin": "bànfǎ",
+              "meaning": "method; solution",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk3",
+                "problems and solutions"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "办法"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "hsk3-lesson-04-v3",
+              "hanzi": "原因",
+              "pinyin": "yuányīn",
+              "meaning": "reason; cause",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk3",
+                "problems and solutions"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "原因"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "hsk3-lesson-04-v4",
+              "hanzi": "影响",
+              "pinyin": "yǐngxiǎng",
+              "meaning": "influence; impact",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk3",
+                "problems and solutions"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "影响"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "hsk3-lesson-04-v5",
+              "hanzi": "结果",
+              "pinyin": "jiéguǒ",
+              "meaning": "result",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk3",
+                "problems and solutions"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "结果"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            }
+          ],
+          "grammar": [
+            {
+              "id": "hsk3-lesson-04-grammar",
+              "title": "如果…就… expresses a condition and result",
+              "explanation": "如果…就… expresses a condition and result; 只要…就… expresses a sufficient condition.",
+              "examples": [
+                "这个问题怎么解决？",
+                "如果我们先检查原因，就能找到办法。",
+                "时间够吗？"
+              ],
+              "level": "hsk3",
+              "reviewed": true
+            }
+          ],
+          "dialogue": [
+            {
+              "id": "hsk3-lesson-04-dialogue",
+              "title": "Problems and solutions: practical conversation",
+              "turns": [
+                {
+                  "speaker": "A",
+                  "hanzi": "这个问题怎么解决？",
+                  "pinyin": "",
+                  "translation": ""
+                },
+                {
+                  "speaker": "B",
+                  "hanzi": "如果我们先检查原因，就能找到办法。",
+                  "pinyin": "",
+                  "translation": ""
+                },
+                {
+                  "speaker": "A",
+                  "hanzi": "时间够吗？",
+                  "pinyin": "",
+                  "translation": ""
+                },
+                {
+                  "speaker": "B",
+                  "hanzi": "只要大家合作，就来得及。",
+                  "pinyin": "",
+                  "translation": ""
+                }
+              ]
+            }
+          ],
+          "activities": [
+            {
+              "type": "multiple-choice",
+              "prompt": "Which Chinese word means “to solve”?",
+              "options": [
+                "办法",
+                "原因",
+                "影响",
+                "解决"
+              ],
+              "answer": "解决",
+              "explanation": "解决 (jiějué) means to solve."
+            },
+            {
+              "type": "listen-and-select",
+              "prompt": "Listen to the Chinese word and choose what you hear.",
+              "audioText": "办法",
+              "options": [
+                "办法",
+                "原因",
+                "影响",
+                "解决"
+              ],
+              "answer": "办法",
+              "explanation": "Listen for the tones and syllables in 办法 (bànfǎ)."
+            },
+            {
+              "type": "multiple-choice",
+              "prompt": "What does 原因 (yuányīn) mean?",
+              "options": [
+                "influence; impact",
+                "method; solution",
+                "reason; cause",
+                "to solve"
+              ],
+              "answer": "reason; cause",
+              "explanation": "The meaning is reason; cause."
+            },
+            {
+              "type": "listen-and-select",
+              "prompt": "Listen and identify the phrase.",
+              "audioText": "这个问题怎么解决？",
+              "options": [
+                "只要大家合作，就来得及。",
+                "如果我们先检查原因，就能找到办法。",
+                "时间够吗？",
+                "这个问题怎么解决？"
+              ],
+              "answer": "这个问题怎么解决？",
+              "explanation": "Listen to the whole phrase, not just one familiar syllable."
+            },
+            {
+              "type": "multiple-choice",
+              "prompt": "Which word belongs to this lesson: problems and solutions?",
+              "options": [
+                "天气",
+                "昨天",
+                "火车",
+                "结果"
+              ],
+              "answer": "结果",
+              "explanation": "结果 means result."
+            }
+          ],
+          "estimatedMinutes": 18,
+          "lessonType": "core",
+          "reviewSchedule": [
+            1,
+            3,
+            7,
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hsk3-unit-05",
+      "title": "Experiences and change",
+      "description": "Describe changes over time and personal experience.",
+      "lessons": [
+        {
+          "id": "hsk3-lesson-05",
+          "title": "Experiences and change",
+          "objectives": [
+            "Describe changes over time and personal experience.",
+            "Recognise and pronounce 5 useful words",
+            "Use the target grammar in a short exchange",
+            "Listen for key words and understand a practical dialogue"
+          ],
+          "vocabulary": [
+            {
+              "id": "hsk3-lesson-05-v1",
+              "hanzi": "变化",
+              "pinyin": "biànhuà",
+              "meaning": "change",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk3",
+                "experiences and change"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "变化"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "hsk3-lesson-05-v2",
+              "hanzi": "提高",
+              "pinyin": "tígāo",
+              "meaning": "to improve; raise",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk3",
+                "experiences and change"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "提高"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "hsk3-lesson-05-v3",
+              "hanzi": "经验",
+              "pinyin": "jīngyàn",
+              "meaning": "experience",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk3",
+                "experiences and change"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "经验"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "hsk3-lesson-05-v4",
+              "hanzi": "习惯",
+              "pinyin": "xíguàn",
+              "meaning": "habit",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk3",
+                "experiences and change"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "习惯"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "hsk3-lesson-05-v5",
+              "hanzi": "适应",
+              "pinyin": "shìyìng",
+              "meaning": "to adapt",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk3",
+                "experiences and change"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "适应"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            }
+          ],
+          "grammar": [
+            {
+              "id": "hsk3-lesson-05-grammar",
+              "title": "越来越 + adjective indicates increasing degree",
+              "explanation": "越来越 + adjective indicates increasing degree; 不但…而且… adds emphasis.",
+              "examples": [
+                "你的中文有什么变化？",
+                "听力越来越好了。",
+                "你怎么提高的？"
+              ],
+              "level": "hsk3",
+              "reviewed": true
+            }
+          ],
+          "dialogue": [
+            {
+              "id": "hsk3-lesson-05-dialogue",
+              "title": "Experiences and change: practical conversation",
+              "turns": [
+                {
+                  "speaker": "A",
+                  "hanzi": "你的中文有什么变化？",
+                  "pinyin": "",
+                  "translation": ""
+                },
+                {
+                  "speaker": "B",
+                  "hanzi": "听力越来越好了。",
+                  "pinyin": "",
+                  "translation": ""
+                },
+                {
+                  "speaker": "A",
+                  "hanzi": "你怎么提高的？",
+                  "pinyin": "",
+                  "translation": ""
+                },
+                {
+                  "speaker": "B",
+                  "hanzi": "我不但每天听，而且常常开口练习。",
+                  "pinyin": "",
+                  "translation": ""
+                }
+              ]
+            }
+          ],
+          "activities": [
+            {
+              "type": "multiple-choice",
+              "prompt": "Which Chinese word means “change”?",
+              "options": [
+                "习惯",
+                "变化",
+                "提高",
+                "经验"
+              ],
+              "answer": "变化",
+              "explanation": "变化 (biànhuà) means change."
+            },
+            {
+              "type": "listen-and-select",
+              "prompt": "Listen to the Chinese word and choose what you hear.",
+              "audioText": "提高",
+              "options": [
+                "习惯",
+                "变化",
+                "提高",
+                "经验"
+              ],
+              "answer": "提高",
+              "explanation": "Listen for the tones and syllables in 提高 (tígāo)."
+            },
+            {
+              "type": "multiple-choice",
+              "prompt": "What does 经验 (jīngyàn) mean?",
+              "options": [
+                "change",
+                "experience",
+                "habit",
+                "to improve; raise"
+              ],
+              "answer": "experience",
+              "explanation": "The meaning is experience."
+            },
+            {
+              "type": "listen-and-select",
+              "prompt": "Listen and identify the phrase.",
+              "audioText": "你的中文有什么变化？",
+              "options": [
+                "你怎么提高的？",
+                "你的中文有什么变化？",
+                "听力越来越好了。",
+                "我不但每天听，而且常常开口练习。"
+              ],
+              "answer": "你的中文有什么变化？",
+              "explanation": "Listen to the whole phrase, not just one familiar syllable."
+            },
+            {
+              "type": "multiple-choice",
+              "prompt": "Which word belongs to this lesson: experiences and change?",
+              "options": [
+                "天气",
+                "昨天",
+                "火车",
+                "适应"
+              ],
+              "answer": "适应",
+              "explanation": "适应 means to adapt."
+            }
+          ],
+          "estimatedMinutes": 18,
+          "lessonType": "core",
+          "reviewSchedule": [
+            1,
+            3,
+            7,
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hsk3-unit-06",
+      "title": "Education and ideas",
+      "description": "Discuss learning strategies and abstract ideas.",
+      "lessons": [
+        {
+          "id": "hsk3-lesson-06",
+          "title": "Education and ideas",
+          "objectives": [
+            "Discuss learning strategies and abstract ideas.",
+            "Recognise and pronounce 5 useful words",
+            "Use the target grammar in a short exchange",
+            "Listen for key words and understand a practical dialogue"
+          ],
+          "vocabulary": [
+            {
+              "id": "hsk3-lesson-06-v1",
+              "hanzi": "知识",
+              "pinyin": "zhīshi",
+              "meaning": "knowledge",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk3",
+                "education and ideas"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "知识"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "hsk3-lesson-06-v2",
+              "hanzi": "能力",
+              "pinyin": "nénglì",
+              "meaning": "ability",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk3",
+                "education and ideas"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "能力"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "hsk3-lesson-06-v3",
+              "hanzi": "方法",
+              "pinyin": "fāngfǎ",
+              "meaning": "method",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk3",
+                "education and ideas"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "方法"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "hsk3-lesson-06-v4",
+              "hanzi": "理解",
+              "pinyin": "lǐjiě",
+              "meaning": "to understand",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk3",
+                "education and ideas"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "理解"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "hsk3-lesson-06-v5",
+              "hanzi": "提高",
+              "pinyin": "tígāo",
+              "meaning": "to improve",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk3",
+                "education and ideas"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "提高"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            }
+          ],
+          "grammar": [
+            {
+              "id": "hsk3-lesson-06-grammar",
+              "title": "对…来说 frames a perspective",
+              "explanation": "对…来说 frames a perspective; 无论…都… means regardless of.",
+              "examples": [
+                "对你来说，什么最重要？",
+                "对我来说，持续练习最重要。",
+                "为什么？"
+              ],
+              "level": "hsk3",
+              "reviewed": true
+            }
+          ],
+          "dialogue": [
+            {
+              "id": "hsk3-lesson-06-dialogue",
+              "title": "Education and ideas: practical conversation",
+              "turns": [
+                {
+                  "speaker": "A",
+                  "hanzi": "对你来说，什么最重要？",
+                  "pinyin": "",
+                  "translation": ""
+                },
+                {
+                  "speaker": "B",
+                  "hanzi": "对我来说，持续练习最重要。",
+                  "pinyin": "",
+                  "translation": ""
+                },
+                {
+                  "speaker": "A",
+                  "hanzi": "为什么？",
+                  "pinyin": "",
+                  "translation": ""
+                },
+                {
+                  "speaker": "B",
+                  "hanzi": "因为无论学什么，都需要时间和方法。",
+                  "pinyin": "",
+                  "translation": ""
+                }
+              ]
+            }
+          ],
+          "activities": [
+            {
+              "type": "multiple-choice",
+              "prompt": "Which Chinese word means “knowledge”?",
+              "options": [
+                "方法",
+                "理解",
+                "知识",
+                "能力"
+              ],
+              "answer": "知识",
+              "explanation": "知识 (zhīshi) means knowledge."
+            },
+            {
+              "type": "listen-and-select",
+              "prompt": "Listen to the Chinese word and choose what you hear.",
+              "audioText": "能力",
+              "options": [
+                "方法",
+                "理解",
+                "知识",
+                "能力"
+              ],
+              "answer": "能力",
+              "explanation": "Listen for the tones and syllables in 能力 (nénglì)."
+            },
+            {
+              "type": "multiple-choice",
+              "prompt": "What does 方法 (fāngfǎ) mean?",
+              "options": [
+                "ability",
+                "knowledge",
+                "method",
+                "to understand"
+              ],
+              "answer": "method",
+              "explanation": "The meaning is method."
+            },
+            {
+              "type": "listen-and-select",
+              "prompt": "Listen and identify the phrase.",
+              "audioText": "对你来说，什么最重要？",
+              "options": [
+                "为什么？",
+                "因为无论学什么，都需要时间和方法。",
+                "对你来说，什么最重要？",
+                "对我来说，持续练习最重要。"
+              ],
+              "answer": "对你来说，什么最重要？",
+              "explanation": "Listen to the whole phrase, not just one familiar syllable."
+            },
+            {
+              "type": "multiple-choice",
+              "prompt": "Which word belongs to this lesson: education and ideas?",
+              "options": [
+                "天气",
+                "提高",
+                "昨天",
+                "火车"
+              ],
+              "answer": "提高",
+              "explanation": "提高 means to improve."
+            }
+          ],
+          "estimatedMinutes": 18,
+          "lessonType": "core",
+          "reviewSchedule": [
+            1,
+            3,
+            7,
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hsk3-unit-07",
+      "title": "Travel and culture",
+      "description": "Discuss cultural experiences and travel impressions.",
+      "lessons": [
+        {
+          "id": "hsk3-lesson-07",
+          "title": "Travel and culture",
+          "objectives": [
+            "Discuss cultural experiences and travel impressions.",
+            "Recognise and pronounce 5 useful words",
+            "Use the target grammar in a short exchange",
+            "Listen for key words and understand a practical dialogue"
+          ],
+          "vocabulary": [
+            {
+              "id": "hsk3-lesson-07-v1",
+              "hanzi": "文化",
+              "pinyin": "wénhuà",
+              "meaning": "culture",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk3",
+                "travel and culture"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "文化"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "hsk3-lesson-07-v2",
+              "hanzi": "历史",
+              "pinyin": "lìshǐ",
+              "meaning": "history",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk3",
+                "travel and culture"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "历史"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "hsk3-lesson-07-v3",
+              "hanzi": "传统",
+              "pinyin": "chuántǒng",
+              "meaning": "tradition",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk3",
+                "travel and culture"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "传统"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "hsk3-lesson-07-v4",
+              "hanzi": "风景",
+              "pinyin": "fēngjǐng",
+              "meaning": "scenery",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk3",
+                "travel and culture"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "风景"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "hsk3-lesson-07-v5",
+              "hanzi": "参观",
+              "pinyin": "cānguān",
+              "meaning": "to visit",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk3",
+                "travel and culture"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "参观"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            }
+          ],
+          "grammar": [
+            {
+              "id": "hsk3-lesson-07-grammar",
+              "title": "虽然…但是… expresses concession",
+              "explanation": "虽然…但是… expresses concession; 不仅…还… adds a second point.",
+              "examples": [
+                "你喜欢中国文化吗？",
+                "喜欢，尤其喜欢历史和传统。",
+                "旅行时你做什么？"
+              ],
+              "level": "hsk3",
+              "reviewed": true
+            }
+          ],
+          "dialogue": [
+            {
+              "id": "hsk3-lesson-07-dialogue",
+              "title": "Travel and culture: practical conversation",
+              "turns": [
+                {
+                  "speaker": "A",
+                  "hanzi": "你喜欢中国文化吗？",
+                  "pinyin": "",
+                  "translation": ""
+                },
+                {
+                  "speaker": "B",
+                  "hanzi": "喜欢，尤其喜欢历史和传统。",
+                  "pinyin": "",
+                  "translation": ""
+                },
+                {
+                  "speaker": "A",
+                  "hanzi": "旅行时你做什么？",
+                  "pinyin": "",
+                  "translation": ""
+                },
+                {
+                  "speaker": "B",
+                  "hanzi": "我不仅参观博物馆，还喜欢看当地风景。",
+                  "pinyin": "",
+                  "translation": ""
+                }
+              ]
+            }
+          ],
+          "activities": [
+            {
+              "type": "multiple-choice",
+              "prompt": "Which Chinese word means “culture”?",
+              "options": [
+                "传统",
+                "历史",
+                "文化",
+                "风景"
+              ],
+              "answer": "文化",
+              "explanation": "文化 (wénhuà) means culture."
+            },
+            {
+              "type": "listen-and-select",
+              "prompt": "Listen to the Chinese word and choose what you hear.",
+              "audioText": "历史",
+              "options": [
+                "传统",
+                "历史",
+                "文化",
+                "风景"
+              ],
+              "answer": "历史",
+              "explanation": "Listen for the tones and syllables in 历史 (lìshǐ)."
+            },
+            {
+              "type": "multiple-choice",
+              "prompt": "What does 传统 (chuántǒng) mean?",
+              "options": [
+                "culture",
+                "history",
+                "scenery",
+                "tradition"
+              ],
+              "answer": "tradition",
+              "explanation": "The meaning is tradition."
+            },
+            {
+              "type": "listen-and-select",
+              "prompt": "Listen and identify the phrase.",
+              "audioText": "你喜欢中国文化吗？",
+              "options": [
+                "你喜欢中国文化吗？",
+                "喜欢，尤其喜欢历史和传统。",
+                "我不仅参观博物馆，还喜欢看当地风景。",
+                "旅行时你做什么？"
+              ],
+              "answer": "你喜欢中国文化吗？",
+              "explanation": "Listen to the whole phrase, not just one familiar syllable."
+            },
+            {
+              "type": "multiple-choice",
+              "prompt": "Which word belongs to this lesson: travel and culture?",
+              "options": [
+                "参观",
+                "天气",
+                "昨天",
+                "火车"
+              ],
+              "answer": "参观",
+              "explanation": "参观 means to visit."
+            }
+          ],
+          "estimatedMinutes": 18,
+          "lessonType": "core",
+          "reviewSchedule": [
+            1,
+            3,
+            7,
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hsk3-unit-08",
+      "title": "Technology and daily life",
+      "description": "Talk about digital tools and everyday technology.",
+      "lessons": [
+        {
+          "id": "hsk3-lesson-08",
+          "title": "Technology and daily life",
+          "objectives": [
+            "Talk about digital tools and everyday technology.",
+            "Recognise and pronounce 5 useful words",
+            "Use the target grammar in a short exchange",
+            "Listen for key words and understand a practical dialogue"
+          ],
+          "vocabulary": [
+            {
+              "id": "hsk3-lesson-08-v1",
+              "hanzi": "技术",
+              "pinyin": "jìshù",
+              "meaning": "technology; technique",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk3",
+                "technology and daily life"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "技术"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "hsk3-lesson-08-v2",
+              "hanzi": "信息",
+              "pinyin": "xìnxī",
+              "meaning": "information",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk3",
+                "technology and daily life"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "信息"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "hsk3-lesson-08-v3",
+              "hanzi": "网络",
+              "pinyin": "wǎngluò",
+              "meaning": "internet; network",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk3",
+                "technology and daily life"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "网络"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "hsk3-lesson-08-v4",
+              "hanzi": "使用",
+              "pinyin": "shǐyòng",
+              "meaning": "to use",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk3",
+                "technology and daily life"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "使用"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "hsk3-lesson-08-v5",
+              "hanzi": "方便",
+              "pinyin": "fāngbiàn",
+              "meaning": "convenient",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk3",
+                "technology and daily life"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "方便"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            }
+          ],
+          "grammar": [
+            {
+              "id": "hsk3-lesson-08-grammar",
+              "title": "通过 + method means by means of",
+              "explanation": "通过 + method means by means of; 越…越… expresses correlation.",
+              "examples": [
+                "你怎么学习汉语？",
+                "我通过手机应用练习。",
+                "网络学习方便吗？"
+              ],
+              "level": "hsk3",
+              "reviewed": true
+            }
+          ],
+          "dialogue": [
+            {
+              "id": "hsk3-lesson-08-dialogue",
+              "title": "Technology and daily life: practical conversation",
+              "turns": [
+                {
+                  "speaker": "A",
+                  "hanzi": "你怎么学习汉语？",
+                  "pinyin": "",
+                  "translation": ""
+                },
+                {
+                  "speaker": "B",
+                  "hanzi": "我通过手机应用练习。",
+                  "pinyin": "",
+                  "translation": ""
+                },
+                {
+                  "speaker": "A",
+                  "hanzi": "网络学习方便吗？",
+                  "pinyin": "",
+                  "translation": ""
+                },
+                {
+                  "speaker": "B",
+                  "hanzi": "很方便，用得越多，越熟悉。",
+                  "pinyin": "",
+                  "translation": ""
+                }
+              ]
+            }
+          ],
+          "activities": [
+            {
+              "type": "multiple-choice",
+              "prompt": "Which Chinese word means “technology; technique”?",
+              "options": [
+                "使用",
+                "信息",
+                "技术",
+                "网络"
+              ],
+              "answer": "技术",
+              "explanation": "技术 (jìshù) means technology; technique."
+            },
+            {
+              "type": "listen-and-select",
+              "prompt": "Listen to the Chinese word and choose what you hear.",
+              "audioText": "信息",
+              "options": [
+                "使用",
+                "信息",
+                "技术",
+                "网络"
+              ],
+              "answer": "信息",
+              "explanation": "Listen for the tones and syllables in 信息 (xìnxī)."
+            },
+            {
+              "type": "multiple-choice",
+              "prompt": "What does 网络 (wǎngluò) mean?",
+              "options": [
+                "information",
+                "internet; network",
+                "technology; technique",
+                "to use"
+              ],
+              "answer": "internet; network",
+              "explanation": "The meaning is internet; network."
+            },
+            {
+              "type": "listen-and-select",
+              "prompt": "Listen and identify the phrase.",
+              "audioText": "你怎么学习汉语？",
+              "options": [
+                "你怎么学习汉语？",
+                "很方便，用得越多，越熟悉。",
+                "我通过手机应用练习。",
+                "网络学习方便吗？"
+              ],
+              "answer": "你怎么学习汉语？",
+              "explanation": "Listen to the whole phrase, not just one familiar syllable."
+            },
+            {
+              "type": "multiple-choice",
+              "prompt": "Which word belongs to this lesson: technology and daily life?",
+              "options": [
+                "天气",
+                "方便",
+                "昨天",
+                "火车"
+              ],
+              "answer": "方便",
+              "explanation": "方便 means convenient."
+            }
+          ],
+          "estimatedMinutes": 18,
+          "lessonType": "core",
+          "reviewSchedule": [
+            1,
+            3,
+            7,
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hsk3-unit-09",
+      "title": "Opinions and discussion",
+      "description": "State a position and support it with reasons.",
+      "lessons": [
+        {
+          "id": "hsk3-lesson-09",
+          "title": "Opinions and discussion",
+          "objectives": [
+            "State a position and support it with reasons.",
+            "Recognise and pronounce 5 useful words",
+            "Use the target grammar in a short exchange",
+            "Listen for key words and understand a practical dialogue"
+          ],
+          "vocabulary": [
+            {
+              "id": "hsk3-lesson-09-v1",
+              "hanzi": "观点",
+              "pinyin": "guāndiǎn",
+              "meaning": "viewpoint",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk3",
+                "opinions and discussion"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "观点"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "hsk3-lesson-09-v2",
+              "hanzi": "意见",
+              "pinyin": "yìjiàn",
+              "meaning": "opinion",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk3",
+                "opinions and discussion"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "意见"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "hsk3-lesson-09-v3",
+              "hanzi": "同意",
+              "pinyin": "tóngyì",
+              "meaning": "to agree",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk3",
+                "opinions and discussion"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "同意"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "hsk3-lesson-09-v4",
+              "hanzi": "不同",
+              "pinyin": "bùtóng",
+              "meaning": "different",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk3",
+                "opinions and discussion"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "不同"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "hsk3-lesson-09-v5",
+              "hanzi": "讨论",
+              "pinyin": "tǎolùn",
+              "meaning": "to discuss",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk3",
+                "opinions and discussion"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "讨论"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            }
+          ],
+          "grammar": [
+            {
+              "id": "hsk3-lesson-09-grammar",
+              "title": "一方面…另一方面… presents two sides",
+              "explanation": "一方面…另一方面… presents two sides; 不过 introduces contrast.",
+              "examples": [
+                "你同意这个观点吗？",
+                "一方面我同意，另一方面还有一些问题。",
+                "你的意见是什么？"
+              ],
+              "level": "hsk3",
+              "reviewed": true
+            }
+          ],
+          "dialogue": [
+            {
+              "id": "hsk3-lesson-09-dialogue",
+              "title": "Opinions and discussion: practical conversation",
+              "turns": [
+                {
+                  "speaker": "A",
+                  "hanzi": "你同意这个观点吗？",
+                  "pinyin": "",
+                  "translation": ""
+                },
+                {
+                  "speaker": "B",
+                  "hanzi": "一方面我同意，另一方面还有一些问题。",
+                  "pinyin": "",
+                  "translation": ""
+                },
+                {
+                  "speaker": "A",
+                  "hanzi": "你的意见是什么？",
+                  "pinyin": "",
+                  "translation": ""
+                },
+                {
+                  "speaker": "B",
+                  "hanzi": "我认为应该继续讨论。",
+                  "pinyin": "",
+                  "translation": ""
+                }
+              ]
+            }
+          ],
+          "activities": [
+            {
+              "type": "multiple-choice",
+              "prompt": "Which Chinese word means “viewpoint”?",
+              "options": [
+                "不同",
+                "同意",
+                "意见",
+                "观点"
+              ],
+              "answer": "观点",
+              "explanation": "观点 (guāndiǎn) means viewpoint."
+            },
+            {
+              "type": "listen-and-select",
+              "prompt": "Listen to the Chinese word and choose what you hear.",
+              "audioText": "意见",
+              "options": [
+                "不同",
+                "同意",
+                "意见",
+                "观点"
+              ],
+              "answer": "意见",
+              "explanation": "Listen for the tones and syllables in 意见 (yìjiàn)."
+            },
+            {
+              "type": "multiple-choice",
+              "prompt": "What does 同意 (tóngyì) mean?",
+              "options": [
+                "different",
+                "opinion",
+                "to agree",
+                "viewpoint"
+              ],
+              "answer": "to agree",
+              "explanation": "The meaning is to agree."
+            },
+            {
+              "type": "listen-and-select",
+              "prompt": "Listen and identify the phrase.",
+              "audioText": "你同意这个观点吗？",
+              "options": [
+                "一方面我同意，另一方面还有一些问题。",
+                "你同意这个观点吗？",
+                "你的意见是什么？",
+                "我认为应该继续讨论。"
+              ],
+              "answer": "你同意这个观点吗？",
+              "explanation": "Listen to the whole phrase, not just one familiar syllable."
+            },
+            {
+              "type": "multiple-choice",
+              "prompt": "Which word belongs to this lesson: opinions and discussion?",
+              "options": [
+                "天气",
+                "昨天",
+                "火车",
+                "讨论"
+              ],
+              "answer": "讨论",
+              "explanation": "讨论 means to discuss."
+            }
+          ],
+          "estimatedMinutes": 18,
+          "lessonType": "core",
+          "reviewSchedule": [
+            1,
+            3,
+            7,
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hsk3-unit-10",
+      "title": "Goals and future plans",
+      "description": "Describe goals, priorities and future intentions.",
+      "lessons": [
+        {
+          "id": "hsk3-lesson-10",
+          "title": "Goals and future plans",
+          "objectives": [
+            "Describe goals, priorities and future intentions.",
+            "Recognise and pronounce 5 useful words",
+            "Use the target grammar in a short exchange",
+            "Listen for key words and understand a practical dialogue"
+          ],
+          "vocabulary": [
+            {
+              "id": "hsk3-lesson-10-v1",
+              "hanzi": "目标",
+              "pinyin": "mùbiāo",
+              "meaning": "goal",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk3",
+                "goals and future plans"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "目标"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "hsk3-lesson-10-v2",
+              "hanzi": "计划",
+              "pinyin": "jìhuà",
+              "meaning": "plan",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk3",
+                "goals and future plans"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "计划"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "hsk3-lesson-10-v3",
+              "hanzi": "机会",
+              "pinyin": "jīhuì",
+              "meaning": "opportunity",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk3",
+                "goals and future plans"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "机会"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "hsk3-lesson-10-v4",
+              "hanzi": "努力",
+              "pinyin": "nǔlì",
+              "meaning": "to work hard",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk3",
+                "goals and future plans"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "努力"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            },
+            {
+              "id": "hsk3-lesson-10-v5",
+              "hanzi": "成功",
+              "pinyin": "chénggōng",
+              "meaning": "success",
+              "partOfSpeech": "vocabulary",
+              "tags": [
+                "hsk3",
+                "goals and future plans"
+              ],
+              "audio": {
+                "type": "device-tts",
+                "text": "成功"
+              },
+              "source": {
+                "name": "Original Learn Chinese teaching sequence",
+                "url": "",
+                "license": "Original project content"
+              }
+            }
+          ],
+          "grammar": [
+            {
+              "id": "hsk3-lesson-10-grammar",
+              "title": "为了 + goal states purpose",
+              "explanation": "为了 + goal states purpose; 只要…就… reinforces a plan.",
+              "examples": [
+                "你今年的目标是什么？",
+                "我的目标是通过HSK三级。",
+                "你怎么实现？"
+              ],
+              "level": "hsk3",
+              "reviewed": true
+            }
+          ],
+          "dialogue": [
+            {
+              "id": "hsk3-lesson-10-dialogue",
+              "title": "Goals and future plans: practical conversation",
+              "turns": [
+                {
+                  "speaker": "A",
+                  "hanzi": "你今年的目标是什么？",
+                  "pinyin": "",
+                  "translation": ""
+                },
+                {
+                  "speaker": "B",
+                  "hanzi": "我的目标是通过HSK三级。",
+                  "pinyin": "",
+                  "translation": ""
+                },
+                {
+                  "speaker": "A",
+                  "hanzi": "你怎么实现？",
+                  "pinyin": "",
+                  "translation": ""
+                },
+                {
+                  "speaker": "B",
+                  "hanzi": "为了成功，我会每天坚持学习。",
+                  "pinyin": "",
+                  "translation": ""
+                }
+              ]
+            }
+          ],
+          "activities": [
+            {
+              "type": "multiple-choice",
+              "prompt": "Which Chinese word means “goal”?",
+              "options": [
+                "努力",
+                "机会",
+                "目标",
+                "计划"
+              ],
+              "answer": "目标",
+              "explanation": "目标 (mùbiāo) means goal."
+            },
+            {
+              "type": "listen-and-select",
+              "prompt": "Listen to the Chinese word and choose what you hear.",
+              "audioText": "计划",
+              "options": [
+                "努力",
+                "机会",
+                "目标",
+                "计划"
+              ],
+              "answer": "计划",
+              "explanation": "Listen for the tones and syllables in 计划 (jìhuà)."
+            },
+            {
+              "type": "multiple-choice",
+              "prompt": "What does 机会 (jīhuì) mean?",
+              "options": [
+                "goal",
+                "opportunity",
+                "plan",
+                "to work hard"
+              ],
+              "answer": "opportunity",
+              "explanation": "The meaning is opportunity."
+            },
+            {
+              "type": "listen-and-select",
+              "prompt": "Listen and identify the phrase.",
+              "audioText": "你今年的目标是什么？",
+              "options": [
+                "为了成功，我会每天坚持学习。",
+                "你今年的目标是什么？",
+                "你怎么实现？",
+                "我的目标是通过HSK三级。"
+              ],
+              "answer": "你今年的目标是什么？",
+              "explanation": "Listen to the whole phrase, not just one familiar syllable."
+            },
+            {
+              "type": "multiple-choice",
+              "prompt": "Which word belongs to this lesson: goals and future plans?",
+              "options": [
+                "天气",
+                "成功",
+                "昨天",
+                "火车"
+              ],
+              "answer": "成功",
+              "explanation": "成功 means success."
+            }
+          ],
+          "estimatedMinutes": 18,
+          "lessonType": "core",
+          "reviewSchedule": [
+            1,
+            3,
+            7,
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hsk3-unit-checkpoint",
+      "title": "Exam preparation",
+      "description": "Mixed listening and vocabulary checkpoint.",
+      "lessons": [
+        {
+          "id": "hsk3-checkpoint-mock",
+          "title": "HSK3 mixed checkpoint",
+          "objectives": [
+            "Review the HSK3 guided course",
+            "Practise listening and word recognition",
+            "Identify vocabulary gaps before moving on"
+          ],
+          "vocabulary": [
+            {
+              "id": "hsk3-exam-v1",
+              "hanzi": "首先",
+              "pinyin": "shǒuxiān",
+              "meaning": "first of all",
+              "audio": {
+                "type": "device-tts",
+                "text": "首先"
+              }
+            },
+            {
+              "id": "hsk3-exam-v2",
+              "hanzi": "然后",
+              "pinyin": "ránhòu",
+              "meaning": "then",
+              "audio": {
+                "type": "device-tts",
+                "text": "然后"
+              }
+            },
+            {
+              "id": "hsk3-exam-v3",
+              "hanzi": "最后",
+              "pinyin": "zuìhòu",
+              "meaning": "finally",
+              "audio": {
+                "type": "device-tts",
+                "text": "最后"
+              }
+            },
+            {
+              "id": "hsk3-exam-v4",
+              "hanzi": "过程",
+              "pinyin": "guòchéng",
+              "meaning": "process",
+              "audio": {
+                "type": "device-tts",
+                "text": "过程"
+              }
+            },
+            {
+              "id": "hsk3-exam-v5",
+              "hanzi": "完成",
+              "pinyin": "wánchéng",
+              "meaning": "to complete",
+              "audio": {
+                "type": "device-tts",
+                "text": "完成"
+              }
+            },
+            {
+              "id": "hsk3-exam-v6",
+              "hanzi": "负责",
+              "pinyin": "fùzé",
+              "meaning": "to be responsible for",
+              "audio": {
+                "type": "device-tts",
+                "text": "负责"
+              }
+            },
+            {
+              "id": "hsk3-exam-v7",
+              "hanzi": "部门",
+              "pinyin": "bùmén",
+              "meaning": "department",
+              "audio": {
+                "type": "device-tts",
+                "text": "部门"
+              }
+            },
+            {
+              "id": "hsk3-exam-v8",
+              "hanzi": "会议",
+              "pinyin": "huìyì",
+              "meaning": "meeting",
+              "audio": {
+                "type": "device-tts",
+                "text": "会议"
+              }
+            },
+            {
+              "id": "hsk3-exam-v9",
+              "hanzi": "安排",
+              "pinyin": "ānpái",
+              "meaning": "to arrange",
+              "audio": {
+                "type": "device-tts",
+                "text": "安排"
+              }
+            },
+            {
+              "id": "hsk3-exam-v10",
+              "hanzi": "联系",
+              "pinyin": "liánxì",
+              "meaning": "to contact",
+              "audio": {
+                "type": "device-tts",
+                "text": "联系"
+              }
+            },
+            {
+              "id": "hsk3-exam-v11",
+              "hanzi": "消息",
+              "pinyin": "xiāoxi",
+              "meaning": "news; message",
+              "audio": {
+                "type": "device-tts",
+                "text": "消息"
+              }
+            },
+            {
+              "id": "hsk3-exam-v12",
+              "hanzi": "新闻",
+              "pinyin": "xīnwén",
+              "meaning": "news",
+              "audio": {
+                "type": "device-tts",
+                "text": "新闻"
+              }
+            },
+            {
+              "id": "hsk3-exam-v13",
+              "hanzi": "报道",
+              "pinyin": "bàodào",
+              "meaning": "report",
+              "audio": {
+                "type": "device-tts",
+                "text": "报道"
+              }
+            },
+            {
+              "id": "hsk3-exam-v14",
+              "hanzi": "根据",
+              "pinyin": "gēnjù",
+              "meaning": "according to",
+              "audio": {
+                "type": "device-tts",
+                "text": "根据"
+              }
+            },
+            {
+              "id": "hsk3-exam-v15",
+              "hanzi": "发生",
+              "pinyin": "fāshēng",
+              "meaning": "to happen",
+              "audio": {
+                "type": "device-tts",
+                "text": "发生"
+              }
+            },
+            {
+              "id": "hsk3-exam-v16",
+              "hanzi": "解决",
+              "pinyin": "jiějué",
+              "meaning": "to solve",
+              "audio": {
+                "type": "device-tts",
+                "text": "解决"
+              }
+            },
+            {
+              "id": "hsk3-exam-v17",
+              "hanzi": "办法",
+              "pinyin": "bànfǎ",
+              "meaning": "method; solution",
+              "audio": {
+                "type": "device-tts",
+                "text": "办法"
+              }
+            },
+            {
+              "id": "hsk3-exam-v18",
+              "hanzi": "原因",
+              "pinyin": "yuányīn",
+              "meaning": "reason; cause",
+              "audio": {
+                "type": "device-tts",
+                "text": "原因"
+              }
+            },
+            {
+              "id": "hsk3-exam-v19",
+              "hanzi": "影响",
+              "pinyin": "yǐngxiǎng",
+              "meaning": "influence; impact",
+              "audio": {
+                "type": "device-tts",
+                "text": "影响"
+              }
+            },
+            {
+              "id": "hsk3-exam-v20",
+              "hanzi": "结果",
+              "pinyin": "jiéguǒ",
+              "meaning": "result",
+              "audio": {
+                "type": "device-tts",
+                "text": "结果"
+              }
+            }
+          ],
+          "grammar": [
+            {
+              "title": "Mixed-level review",
+              "explanation": "Use the grammar patterns from this level. Read the prompt carefully and listen for the whole word, including its tone.",
+              "examples": [
+                "这个工作怎么做？",
+                "谁负责这个项目？",
+                "你看到今天的新闻了吗？"
+              ]
+            }
+          ],
+          "dialogue": [
+            {
+              "title": "Checkpoint instructions",
+              "turns": [
+                {
+                  "speaker": "A",
+                  "hanzi": "请听清楚，再选择正确的答案。"
+                },
+                {
+                  "speaker": "B",
+                  "hanzi": "我准备好了。"
+                }
+              ]
+            }
+          ],
+          "activities": [
+            {
+              "type": "listen-and-select",
+              "prompt": "Listening checkpoint: choose the word you hear.",
+              "audioText": "首先",
+              "options": [
+                "完成",
+                "最后",
+                "过程",
+                "首先"
+              ],
+              "answer": "首先",
+              "explanation": "首先 (shǒuxiān) means first of all."
+            },
+            {
+              "type": "listen-and-select",
+              "prompt": "Listening checkpoint: choose the word you hear.",
+              "audioText": "然后",
+              "options": [
+                "完成",
+                "然后",
+                "负责",
+                "过程"
+              ],
+              "answer": "然后",
+              "explanation": "然后 (ránhòu) means then."
+            },
+            {
+              "type": "listen-and-select",
+              "prompt": "Listening checkpoint: choose the word you hear.",
+              "audioText": "最后",
+              "options": [
+                "完成",
+                "最后",
+                "负责",
+                "部门"
+              ],
+              "answer": "最后",
+              "explanation": "最后 (zuìhòu) means finally."
+            },
+            {
+              "type": "listen-and-select",
+              "prompt": "Listening checkpoint: choose the word you hear.",
+              "audioText": "过程",
+              "options": [
+                "会议",
+                "负责",
+                "过程",
+                "部门"
+              ],
+              "answer": "过程",
+              "explanation": "过程 (guòchéng) means process."
+            },
+            {
+              "type": "listen-and-select",
+              "prompt": "Listening checkpoint: choose the word you hear.",
+              "audioText": "完成",
+              "options": [
+                "会议",
+                "安排",
+                "完成",
+                "部门"
+              ],
+              "answer": "完成",
+              "explanation": "完成 (wánchéng) means to complete."
+            },
+            {
+              "type": "multiple-choice",
+              "prompt": "Choose the meaning of 负责 (fùzé).",
+              "options": [
+                "meeting",
+                "to arrange",
+                "to be responsible for",
+                "to contact"
+              ],
+              "answer": "to be responsible for",
+              "explanation": "负责 means to be responsible for."
+            },
+            {
+              "type": "multiple-choice",
+              "prompt": "Choose the meaning of 部门 (bùmén).",
+              "options": [
+                "department",
+                "news; message",
+                "to arrange",
+                "to contact"
+              ],
+              "answer": "department",
+              "explanation": "部门 means department."
+            },
+            {
+              "type": "multiple-choice",
+              "prompt": "Choose the meaning of 会议 (huìyì).",
+              "options": [
+                "meeting",
+                "news",
+                "news; message",
+                "to contact"
+              ],
+              "answer": "meeting",
+              "explanation": "会议 means meeting."
+            },
+            {
+              "type": "multiple-choice",
+              "prompt": "Choose the meaning of 安排 (ānpái).",
+              "options": [
+                "news",
+                "news; message",
+                "report",
+                "to arrange"
+              ],
+              "answer": "to arrange",
+              "explanation": "安排 means to arrange."
+            },
+            {
+              "type": "multiple-choice",
+              "prompt": "Choose the meaning of 联系 (liánxì).",
+              "options": [
+                "according to",
+                "news",
+                "report",
+                "to contact"
+              ],
+              "answer": "to contact",
+              "explanation": "联系 means to contact."
+            },
+            {
+              "type": "multiple-choice",
+              "prompt": "Choose the correct word: 我___中文。",
+              "options": [
+                "学习",
+                "昨天",
+                "桌子",
+                "机场"
+              ],
+              "answer": "学习",
+              "explanation": "学习 means to study; 我学习中文 means I study Chinese."
+            },
+            {
+              "type": "multiple-choice",
+              "prompt": "Choose the correct word: 因为下雨，___我不出去。",
+              "options": [
+                "所以",
+                "但是",
+                "还是",
+                "已经"
+              ],
+              "answer": "所以",
+              "explanation": "因为…所以… links a reason and its result."
+            },
+            {
+              "type": "multiple-choice",
+              "prompt": "Choose the correct word: 这本书___那本书贵。",
+              "options": [
+                "比",
+                "从",
+                "给",
+                "在"
+              ],
+              "answer": "比",
+              "explanation": "A 比 B + adjective compares two things."
+            },
+            {
+              "type": "multiple-choice",
+              "prompt": "Choose the correct word: 我___去过北京。",
+              "options": [
+                "以前",
+                "马上",
+                "正在",
+                "如果"
+              ],
+              "answer": "以前",
+              "explanation": "以前 means before or formerly."
+            },
+            {
+              "type": "multiple-choice",
+              "prompt": "Choose the correct connector: ___你每天练习，中文就会进步。",
+              "options": [
+                "只要",
+                "虽然",
+                "因为",
+                "或者"
+              ],
+              "answer": "只要",
+              "explanation": "只要…就… expresses a sufficient condition."
+            },
+            {
+              "type": "multiple-choice",
+              "prompt": "阅读理解：李华最近开始学习中文写作。她每天先读一篇短文章，然后记下新的词语。遇到不懂的地方，她会查词典，也会向老师请教。她觉得进步需要时间，但是每天练习很重要。\n\n李华最近开始学习什么？",
+              "options": [
+                "中文写作",
+                "数学",
+                "英语口语",
+                "历史"
+              ],
+              "answer": "中文写作",
+              "explanation": "The first sentence says she began learning Chinese writing."
+            },
+            {
+              "type": "multiple-choice",
+              "prompt": "阅读理解：李华最近开始学习中文写作。她每天先读一篇短文章，然后记下新的词语。遇到不懂的地方，她会查词典，也会向老师请教。她觉得进步需要时间，但是每天练习很重要。\n\n她每天先做什么？",
+              "options": [
+                "查词典",
+                "读一篇短文章",
+                "问老师",
+                "写一封信"
+              ],
+              "answer": "读一篇短文章",
+              "explanation": "The passage says 她每天先读一篇短文章."
+            },
+            {
+              "type": "multiple-choice",
+              "prompt": "阅读理解：李华最近开始学习中文写作。她每天先读一篇短文章，然后记下新的词语。遇到不懂的地方，她会查词典，也会向老师请教。她觉得进步需要时间，但是每天练习很重要。\n\n她把什么记下来？",
+              "options": [
+                "新的词语",
+                "电话号码",
+                "地址",
+                "考试成绩"
+              ],
+              "answer": "新的词语",
+              "explanation": "The passage says 记下新的词语."
+            },
+            {
+              "type": "multiple-choice",
+              "prompt": "阅读理解：李华最近开始学习中文写作。她每天先读一篇短文章，然后记下新的词语。遇到不懂的地方，她会查词典，也会向老师请教。她觉得进步需要时间，但是每天练习很重要。\n\n她遇到不懂的地方会怎么做？",
+              "options": [
+                "马上放弃",
+                "只问朋友",
+                "查词典或请教老师",
+                "不再学习"
+              ],
+              "answer": "查词典或请教老师",
+              "explanation": "The passage mentions looking up a dictionary and asking the teacher."
+            },
+            {
+              "type": "multiple-choice",
+              "prompt": "阅读理解：李华最近开始学习中文写作。她每天先读一篇短文章，然后记下新的词语。遇到不懂的地方，她会查词典，也会向老师请教。她觉得进步需要时间，但是每天练习很重要。\n\n文章最后强调什么？",
+              "options": [
+                "学习要很快",
+                "每天练习很重要",
+                "只需要考试",
+                "不用读文章"
+              ],
+              "answer": "每天练习很重要",
+              "explanation": "The final sentence says daily practice is important."
+            }
+          ],
+          "estimatedMinutes": 25,
+          "lessonType": "checkpoint",
+          "examBlueprint": "practice-only; not an official examination paper",
+          "readingPassage": "李华最近开始学习中文写作。她每天先读一篇短文章，然后记下新的词语。遇到不懂的地方，她会查词典，也会向老师请教。她觉得进步需要时间，但是每天练习很重要。"
+        }
+      ]
+    }
+  ]
+}
