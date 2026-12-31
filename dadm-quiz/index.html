@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>DADM true or false v2.0: 100 questions</title>
+<meta name="claude:search" content="A 100-question true or false quiz for a decision analysis and decision making course. Tap True or False and the reason appears at once. Topics are jumbled: sensitivity analysis, regression, ANOVA, game theory, value-focused thinking, probability, decision trees and decision traps. Shows the score by topic and lets you redo the wrong ones.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#d6e8fa,#143a30);--ink:light-dark(#0f3a73,#f4f7ec);--card:light-dark(#fff,#1f5043);--soft:light-dark(#b3d2f1,#356b5b);--tt:light-dark(#1b6e3c,#a5ebb9);--ft:light-dark(#b3261e,#ffb9b1)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+main{max-width:680px;margin:auto;padding:16px 16px 48px}
+h1,h2,.q{font-family:"Source Serif 4",Georgia,serif}.head{display:flex;justify-content:space-between;align-items:center;gap:10px}.size{display:flex;gap:6px;flex:none}.size button{width:46px;padding:0}
+h1{font-size:28px;line-height:1.1;margin:4px 0 10px}h2{font-size:24px;line-height:1.1;margin:32px 0 10px}
+.row{display:flex;justify-content:space-between;gap:12px;font-weight:700}
+.bar{height:10px;border-radius:9px;background:var(--soft);overflow:hidden;margin:6px 0 14px}.bar i{display:block;height:100%;background:var(--ink);border-radius:9px}
+.card{background:var(--card);border-radius:22px;padding:20px}
+.q{font-size:calc(22px*var(--z,1));line-height:1.4;font-weight:600;margin:0;min-height:5.2em}
+button{font:inherit;font-weight:700;min-height:46px;border:0;border-radius:14px;padding:8px 16px;color:var(--ink);background:var(--soft);cursor:pointer}
+button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}button:disabled{cursor:default}
+.ans{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}
+.ans button{font-size:21px;min-height:62px;color:#fff;background:#1f7a45}.ans button+button{background:#c0352b}
+.ans .dim{opacity:.35}.ans .pick{box-shadow:0 0 0 4px var(--card),0 0 0 7px var(--ink)}
+#why{margin-top:18px}#why b{display:block;font-size:calc(19px*var(--z,1))}.ok{color:var(--tt)}.no{color:var(--ft)}
+#why p{margin:6px 0 10px;font-size:calc(18px*var(--z,1))}#why small{font-size:15px}
+.nav{display:grid;grid-template-columns:1fr 2fr;gap:12px;margin-top:14px}.go{background:var(--ink)!important;color:var(--bg)!important}
+#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(46px,1fr));gap:6px}
+#grid button{padding:0;border-radius:10px;font-size:15px}#grid .r{background:#1f7a45;color:#fff}#grid .w{background:#c0352b;color:#fff}#grid .now{outline:3px solid var(--ink);outline-offset:1px}
+.tp{margin-bottom:4px}.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.key{font-size:15px;margin:0 0 10px}
+</style></head><body><main>
+<div class="head"><h1>DADM true or false v2.0</h1><div class="size"><button id="less" aria-label="Smaller text">A−</button><button id="more" aria-label="Larger text">A+</button></div></div>
+<div class="row"><span id="pos"></span><span id="score"></span></div>
+<div class="bar"><i id="prog"></i></div>
+<section class="card"><p class="q" id="q"></p>
+<div class="ans"><button id="bt">True</button><button id="bf">False</button></div>
+<div id="why" aria-live="polite"></div></section>
+<div class="nav"><button id="prev">Back</button><button id="next" class="go">Next</button></div>
+<h2>Score by topic</h2><div id="topics"></div>
+<div class="acts"><button id="redo"></button><button id="fresh">Start again, new order</button></div>
+<h2>All questions</h2><p class="key">Green is right, red is wrong. Tap a number to go there.</p><div id="grid"></div>
+</main>
+<script>{
+const N={S:'Sensitivity analysis',R:'Linear regression',A:'ANOVA',G:'Game theory',V:'Value-focused thinking (VFT)',P:'Probability and Bayes',D:'Decision trees',T:'Decision traps'};
+// [topic, statement, answer (1 = true), reason]. Keep the order: saved answers use the position as id.
+const Q=[
+['S','A shadow price shows how much Z changes when the R.H. side of a constraint goes up by one unit, inside the allowable range.',1,'That is its definition. Outside the allowable range it is no longer valid, and you must solve again.'],
+['S','A resource has 1,400 hours and an allowable increase of 300. So the new limit of the range is 300 hours.',0,'The allowable increase is added to the present value. New limit = 1,400 + 300 = 1,700 hours.'],
+['S','If a resource has slack (some of it is left over), its shadow price is 0.',1,'Slack × shadow price = 0. More of something you already have left over adds nothing to Z.'],
+['S','A product is being made and its unit profit rises, inside the allowable range. The plan stays the same, and so does the total profit.',0,'The plan stays the same, but Z changes. Change in Z = final value × change in unit profit.'],
+['S','A product that is being made has a reduced cost of 0. This means that it earns no profit.',0,'Reduced cost is 0 for items in use. It only means that nothing has to improve for the item to enter the plan. The product still earns its unit profit.'],
+['S','In a cost problem, an unused route has a reduced cost of 250. It becomes worth using only if its cost falls by more than $250.',1,'Forcing one unit onto it now adds $250 to the total cost, so its cost must fall by more than that.'],
+['S','Two costs change together and the 100% rule gives a total of 120%. So the optimal plan must change.',0,'Above 100% means “not sure”, not “must change”. Solve the model again to find out.'],
+['S','Stitching time has a shadow price of Rs. 1,800 and an allowable increase of 60 hours. Buying 40 more hours at Rs. 1,200 extra each gives a net benefit of Rs. 24,000.',1,'40 is inside 60. Net benefit = (shadow price − extra cost) × hours = (1,800 − 1,200) × 40 = Rs. 24,000.'],
+['S','In the Excel sensitivity report, 1E+30 means that there is no limit in that direction.',1,'1E+30 is Excel’s way to write infinity.'],
+['S','To see the effect of a change in the profit of one unit, you use the Constraints table.',0,'Profit or cost per unit is in the top table, Variable Cells. The Constraints table is for changes in the amount available.'],
+['S','A resource has a shadow price of 50 and an allowable increase of 60 hours. So 80 more hours will surely add 80 × 50 = 4,000 to Z.',0,'80 is outside 60. You can rely on only 60 × 50 = 3,000. For the rest, solve again.'],
+['S','In a cost minimisation problem, a capacity has a shadow price of −120. One more unit of capacity lowers the total cost by 120, inside the range.',1,'The sign shows how Z moves. In a cost problem a fall in Z is good, so extra capacity saves 120 per unit.'],
+['S','An unused variable with a reduced cost of 0 is a sign that there may be another plan with the same best total.',1,'This is an alternative optimum: the item could enter the plan without making Z worse. If the solution is degenerate, the other plan may not really exist.'],
+['S','If a completely new constraint is added to the model, the old sensitivity report can still give the new optimal plan.',0,'The report covers changes to the numbers already in the model. For a new constraint, solve again.'],
+['R','In Ŷ = a + bX, b is the point where the line crosses the Y axis.',0,'That is a, the intercept. b is the slope: the change in predicted Y when X rises by 1.'],
+['R','R² can be calculated as 1 − SSE ÷ SST.',1,'SSE ÷ SST is the unexplained share. Take it away from 1 and the explained share is left, the same as SSR ÷ SST.'],
+['R','R² = 0.80 means that 80% of the predictions are correct.',0,'It means that the model explains 80% of the variation in Y. It says nothing about how many predictions are exactly right.'],
+['R','If the residual is positive, the prediction was too low.',1,'Residual = actual Y − predicted Y. It is positive when the actual value is above the prediction.'],
+['R','SSR is the part of the variation in Y that the regression line does not explain.',0,'SSR is the explained part. SSE (error) is the unexplained part. SST = SSR + SSE.'],
+['R','Using Ŷ = 0.4 + 2.2X, the predicted Y for X = 4 is 9.2.',1,'Ŷ = 0.4 + 2.2 × 4 = 0.4 + 8.8 = 9.2.'],
+['R','A regression with a high R² proves that X causes Y.',0,'Regression shows a relationship. It does not prove a cause: another factor may drive both.'],
+['R','A simple regression has a slope of −3 and R² = 0.81. So the correlation r is +0.90.',0,'r takes the sign of the slope. √0.81 = 0.90 and the slope is negative, so r = −0.90.'],
+['R','The best-fitting line is the one with the smallest sum of squared residuals.',1,'This is the least squares idea. Squaring stops plus and minus gaps from cancelling, and makes large misses count more.'],
+['R','If the 95% confidence interval of a slope includes 0, that slope is not significant at the 5% level.',1,'0 is still a believable value for the slope, so X may have no effect on Y.'],
+['R','Multiple regression means that there are two or more dependent variables.',0,'It has two or more independent variables (predictors, X). There is still one dependent variable, Y.'],
+['A','With 30 observations and 4 independent variables, the residual degrees of freedom are 25.',1,'Residual df = n − k − 1 = 30 − 4 − 1 = 25.'],
+['A','In an ANOVA table, MSR and MSE add up to a total mean square, in the same way as SS and df.',0,'Only df and SS add down the column. MS is found across the row: MS = SS ÷ df.'],
+['A','F is equal to MSR ÷ MSE.',1,'It compares the explained variation with the unexplained variation, each per degree of freedom.'],
+['A','In the ANOVA table for a regression, the total degrees of freedom are equal to n, the number of observations.',0,'Total df = n − 1. So if total df is 29, n is 30.'],
+['A','If R² = 0.80 and SST = 1,000, then SSR = 800.',1,'SSR = R² × SST = 0.80 × 1,000 = 800. That leaves SSE = 200.'],
+['A','“40% of the variation is unexplained” means that R² = 0.40.',0,'R² is the explained share. R² = 1 − 0.40 = 0.60.'],
+['A','In the F test of a regression model, H₀ says that at least one slope is not zero.',0,'That is H₁. H₀ says that all the slopes are zero, so the model explains nothing.'],
+['A','Significance F is 0.02. At the 5% level we reject H₀, and the model is significant.',1,'0.02 is below 0.05. So there is evidence that at least one slope is not zero.'],
+['A','If MSE = 9, the standard error of the estimate is 3.',1,'s = √MSE = √9 = 3. It is the typical size of a residual.'],
+['A','If you know n, k, R² and F, but no SS, MS or standard error, you can complete the whole ANOVA table.',0,'With n and k known, F and R² give each other, so they are one fact. You also need one real size, such as an SS, an MS or s.'],
+['A','If SSR = 800 and MSR = 200, the model has 4 independent variables.',1,'MSR = SSR ÷ k, so k = SSR ÷ MSR = 800 ÷ 200 = 4.'],
+['A','A one-way ANOVA compares the means of 4 groups. The between-groups degrees of freedom are 4.',0,'Between-groups df = number of groups − 1 = 4 − 1 = 3. Within-groups df = n − number of groups.'],
+['G','In a Nash equilibrium, no player can gain by changing only their own choice.',1,'This is the definition. Each choice is the best response to the other player’s choice: “no regrets”.'],
+['G','To find a dominated strategy, a player compares their own payoff with the opponent’s payoff in the same cell.',0,'A player compares their own payoffs with each other, while the other player’s choice stays the same. Beating the other player is not the aim.'],
+['G','A Nash equilibrium is always the best possible result for both players.',0,'In the prisoner’s dilemma the equilibrium is (−6, −6), although (−2, −2) is better for both.'],
+['G','A prisoner gets −6 or 0 by confessing, and −10 or −2 by not confessing, in the same two cases. So confessing is strictly dominant.',1,'Confessing pays more in every case: −6 > −10 and 0 > −2, with no ties.'],
+['G','In IEDS, we remove the dominant strategies one by one.',0,'We remove the dominated strategies, the worse ones. A dominant strategy is the one that a rational player keeps and plays.'],
+['G','When only strictly dominated strategies are removed, the order of elimination does not change the final result.',1,'Any order leads to the same remaining cells. This is not guaranteed for weakly dominated strategies.'],
+['G','Every game has exactly one Nash equilibrium in pure strategies.',0,'A game can have one, several or none in pure strategies. With none, players mix their choices at random.'],
+['G','If IEDS with strict dominance leaves only one cell, that cell is the only Nash equilibrium.',1,'Strict elimination never removes a Nash equilibrium. So if one cell is left, it is the solution and the only equilibrium.'],
+['G','Strategy D pays a player 8 and 6. Strategy M pays the same player 8 and 9 in the same two cases. So D is strictly dominated by M.',0,'There is a tie (8 = 8), so D is only weakly dominated. Strict dominance needs a higher payoff in every case.'],
+['G','Removing a weakly dominated strategy can lose a Nash equilibrium.',1,'That is why we keep weakly dominated strategies unless the question says otherwise.'],
+['G','In the cell (11, 9), the 9 is the column player’s payoff.',1,'The first number belongs to the row player, and the second to the column player.'],
+['G','“Complete information” means that each player already knows which choice the other player will make.',0,'It means that everyone knows the players, the choices and the payoffs. The other player’s actual choice is still unknown.'],
+['G','In the circling method, you circle the row player’s highest first number in each row.',0,'Circle it in each column. The column player’s choice is held fixed, and the row player compares the rows.'],
+['G','In a zero-sum game, one player’s gain is the other player’s loss.',1,'The two payoffs add up to zero, so there is nothing to gain by cooperating.'],
+['V','Value-focused thinking starts by listing the alternatives that are already available.',0,'That is alternative-focused thinking. VFT starts with values (what matters), then uses them to create and evaluate alternatives.'],
+['V','In V(x) = Σ wᵢ vᵢ(xᵢ), the term vᵢ(xᵢ) turns a real score into a value from 0 to 1.',1,'We need it because rupees and minutes cannot be added. xᵢ is the real score, and vᵢ(xᵢ) is its value.'],
+['V','The weights wᵢ in the additive value function are the local weights.',0,'They are the global weights, found by multiplying down each branch. All of them together add up to 1.'],
+['V','A branch has a weight of 0.40, and safety has a local weight of 0.60 inside it. The global weight of safety is 0.24.',1,'Global weight = multiply down the branch = 0.40 × 0.60 = 0.24.'],
+['V','A family wants low rent. In the value function for rent, the highest rent gets the value 1.',0,'Less is better here, so the lowest rent gets 1 and the highest rent gets 0.'],
+['V','A fundamental objective is important in itself. A means objective is important because it helps to achieve something else.',1,'Test it by asking “Why is that important?” In a clinic, short waiting time is a means, and quality of care is fundamental.'],
+['V','“Ship 90% of orders within two days” is an objective, not a goal.',0,'It is a goal, because it sets a level to reach. An objective gives only a direction, such as “ship orders faster”.'],
+['V','Piecewise linear, exponential and discrete are types of value functions for a single measure.',1,'They are single-dimensional value functions (SDVF): straight lines, a curve, or categories. The overall function is usually additive.'],
+['V','“Deterministic analysis” in step 8 means that the scores are uncertain and have probabilities.',0,'Deterministic means that the scores are treated as certain. You calculate V(x) and rank. Leaving risk out is a limitation.'],
+['V','Weights in VFT depend on opinion, and sensitivity analysis helps to check this limitation.',1,'You change a weight and see if the winner changes. If it does not, the opinion matters less.'],
+['V','In the VFT sensitivity analysis, you raise one weight and leave all the other weights exactly as they were.',0,'The weights must still add up to 1. So the others shrink or grow in proportion.'],
+['V','Rent has a straight-line value function: 150 is worst (0) and 50 is best (1). A rent of 80 has a value of 0.70.',1,'v = (score − worst) ÷ (best − worst) = (80 − 150) ÷ (50 − 150) = 0.70.'],
+['V','In the 10 steps, you generate alternatives before you create the objectives hierarchy.',0,'The hierarchy is step 2, and generating alternatives is step 6. The values come first, so that they can lead to better alternatives.'],
+['V','If two evaluation measures overlap, the additive formula can count the same thing twice.',1,'The formula only adds, so it assumes independent measures. Remedy: combine the overlapping measures.'],
+['P','Two events with probabilities above 0 are mutually exclusive. So they are independent.',0,'They are dependent. If one happens, the probability of the other falls to 0.'],
+['P','P(A | B) = P(AB) ÷ P(B).',1,'“Given B” means that you look only at the B group, so you divide the joint probability by P(B).'],
+['P','For any two events, P(A or B) = P(A) + P(B).',0,'Only if they are mutually exclusive. In general you subtract the overlap: P(A) + P(B) − P(AB).'],
+['P','0.3% of people have a disease, and a test is 99% accurate in both directions. A person who tests positive has a 99% chance of having the disease.',0,'It is about 23%. P(disease | +) = .003 × .99 ÷ (.003 × .99 + .997 × .01) = .00297 ÷ .01294 = .23. Most positives come from the large healthy group.'],
+['P','40% of students take management, 30% take finance and 10% take both. So 60% take at least one of them.',1,'P(M or F) = .40 + .30 − .10 = .60.'],
+['P','In Bayes’ law, the posterior probability is the prior probability revised with new information.',1,'Prior = before the information. Posterior = after it.'],
+['P','P(positive | disease) and P(disease | positive) are two ways to write the same probability.',0,'The given group is different: sick people in the first, people who tested positive in the second. Bayes’ law turns one into the other.'],
+['P','Machine I makes 35% of the output and machine II makes 25%. If there is only one other machine, it makes 40%.',1,'The shares add up to 100%, so the rest is 100 − 35 − 25 = 40%. This prior is often hidden in the question.'],
+['P','“22% of dog owners also have a cat” is a joint probability.',0,'It is conditional: P(cat | dog) = .22. For the joint probability, multiply it by P(dog).'],
+['P','A and B are independent, with P(A) = .50 and P(B) = .40. So P(AB) = .20.',1,'For independent events, P(AB) = P(A) × P(B) = .50 × .40 = .20.'],
+['P','Classical probability is found from how often an event happened in the past.',0,'That is relative frequency. Classical probability is known before the event: outcomes you want ÷ all outcomes, such as 4/52 for an ace.'],
+['P','A set of events is collectively exhaustive when it includes every possible event.',1,'Nothing is left out. If the events are also mutually exclusive, their probabilities add up to 1.'],
+['P','A bag has 5 balls, 3 of them red. Two are drawn without putting any back. The probability that both are red is .30.',1,'The total changes after the first draw: 3/5 × 2/4 = 6/20 = .30.'],
+['D','In a decision tree, a square is a point where chance decides what happens.',0,'A square is a decision node: you choose. A circle is a probability node: chance decides.'],
+['D','A decision tree is drawn from left to right, but solved from right to left.',1,'You draw in the order things happen, then work backwards. To choose well now, you must know the value of what comes later.'],
+['D','An office earns $100,000 with probability .60 and loses $40,000 with probability .40. Its EMV is $44,000.',1,'EMV = .60 × 100,000 + .40 × (−40,000) = 60,000 − 16,000 = $44,000.'],
+['D','EMV is the amount that you will receive when you make the decision once.',0,'It is the average over many repetitions. In one try you get one of the actual payoffs.'],
+['D','EVPI is equal to the expected opportunity loss (EOL) of the best decision.',1,'EVPI = expected value with perfect information − best EMV, and this always equals the lowest EOL.'],
+['D','Sample information, such as an analyst’s report, can be worth more than perfect information.',0,'EVSI is never more than EVPI. A report that can be wrong cannot beat a perfect one.'],
+['D','Maximin is the criterion of an optimist.',0,'Maximin is for a pessimist: the best of the worst payoffs. The optimist uses maximax, the best of the best.'],
+['D','Minimax regret chooses the alternative whose largest regret is the smallest.',1,'Regret = best payoff in the column − your payoff. Find the largest regret of each alternative, then pick the smallest of them.'],
+['D','Every project on offer has a negative EMV. If you may do nothing, then doing nothing is the best choice by EMV.',1,'Doing nothing gives 0, and 0 is better than a negative EMV. Questions often do not mention this option.'],
+['D','You are given P(report | state). You can put these numbers directly on the last branches of the tree, after the report.',0,'Those branches need P(state | report). Use Bayes first: joint ÷ total. The totals P(report) go on the report branches.'],
+['T','A bank lends 2 million more to a defaulter only to rescue the first loan. This is the sunk-cost trap.',1,'The past loan is driving a new decision, although it should not count. This is escalation of commitment.'],
+['T','Each department adds 10% to its forecast “just to be safe”. This is the overconfidence trap.',0,'It is the prudence trap. The margins pile up: three margins of 10% turn 1,000 into 1,331. Overconfidence makes a range too narrow.'],
+['T','People may choose differently when the same plan is described as “90% survive” or as “10% die”.',1,'This is the framing trap. The facts are the same, but the wording changes the choice.'],
+['T','People usually take risks when a choice is worded as a gain, and avoid risks when it is worded as a loss.',0,'It is the opposite: they avoid risk with gains and take risk with losses. With the sunken barges, 71% chose the safe “save one” plan, but 80% gambled when it was worded as losses.'],
+['T','A buyer’s offer is pulled towards the seller’s first asking price. This is the recallability trap.',0,'It is anchoring: the first information gets too much weight. Recallability is about dramatic events that are easy to remember.'],
+['T','After news of a plane crash, people think that flying is more dangerous than it really is. This is the recallability trap.',1,'Dramatic, easily remembered events seem more likely than they are. The remedy is to get actual statistics.'],
+['T','With enough experience, a manager can remove the decision traps completely.',0,'Nobody can remove them completely, because they are built into how we think. The best defence is awareness.'],
+['T','Asking someone you respect to play devil’s advocate is a way to avoid the confirming-evidence trap.',1,'They argue against your view, so you see the evidence that you would otherwise avoid or play down.'],
+['T','A new manager, who has invested nothing, keeps the old supplier because “we have always used them”. This is the sunk-cost trap.',0,'It is the status quo trap: avoiding change. Sunk cost means defending your own past investment.'],
+['T','In the overconfidence trap, the range that people give for an estimate is too narrow.',1,'They are too sure of their accuracy. To avoid it, start by considering the extremes, then challenge them.'],
+['T','To avoid anchoring, you should hear other people’s estimates before you think about the problem on your own.',0,'Think about it on your own first, so that their ideas do not anchor you. Then ask a variety of people.'],
+['T','To avoid the status quo trap, ask whether you would choose the present situation if it were not already the status quo.',1,'If the answer is no, you are staying from habit and not because it is the best option.']
+];
+const $=i=>document.getElementById(i),KEY='dadm-tf-1';
+const jumble=ids=>{ // random order, never two of one topic in a row while another topic is available
+  const g={};ids.forEach(i=>(g[Q[i][0]]??=[]).push(i));
+  for(const l of Object.values(g))for(let i=l.length;i>1;){const j=Math.random()*i--|0;[l[i],l[j]]=[l[j],l[i]]}
+  const out=[];let last='';
+  while(out.length<ids.length){
+    const left=ids.length-out.length,all=Object.keys(g).filter(t=>g[t].length);
+    let c=all.filter(t=>t!==last);if(!c.length)c=all;
+    const must=c.find(t=>g[t].length*2>=left+1);
+    let r=Math.random()*c.reduce((s,t)=>s+g[t].length,0),t=must||c.find(t=>(r-=g[t].length)<0)||c[0];
+    out.push(g[t].pop());last=t}
+  return out};
+const set=ids=>({order:jumble(ids),ans:{},i:0});
+const valid=s=>s?.main?.order?.length===Q.length;
+let st,armed=0;
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch{}};
+const cur=()=>st.redo||st.main,right=(s,i)=>s.ans[i]===Q[i][2];
+const show=()=>{
+  const s=cur(),id=s.order[s.i],q=Q[id],a=s.ans[id],done=a!==undefined,n=Object.keys(s.ans).length,ok=s.order.filter(i=>right(s,i)).length;
+  $('pos').textContent=(st.redo?'Wrong ones: ':'Question ')+(s.i+1)+' of '+s.order.length;
+  $('score').textContent=ok+' right of '+n;
+  $('prog').style.width=n/s.order.length*100+'%';
+  $('q').textContent=q[1];
+  [['bt',1],['bf',0]].forEach(([b,v])=>{$(b).disabled=done;$(b).className=done?(v===q[2]?'':'dim')+(v===a?' pick':''):''});
+  $('why').innerHTML=done?`<b class="${a===q[2]?'ok':'no'}">${a===q[2]?'Right':'Not right'}. The statement is ${q[2]?'true':'false'}.</b><p>${q[3]}</p><small>Topic: ${N[q[0]]}</small>`:'';
+  $('prev').disabled=!s.i;$('prev').style.opacity=s.i?1:.4;
+  const end=n===s.order.length;
+  $('next').textContent=end?'See my score by topic':done?'Next question':'Skip for now';
+  $('topics').innerHTML=Object.keys(N).map(t=>{const l=s.order.filter(i=>Q[i][0]===t),d=l.filter(i=>i in s.ans),r=d.filter(i=>right(s,i)).length;
+    return l.length?`<div class="tp"><div class="row"><span>${N[t]}</span><span>${d.length?r+' of '+d.length:'–'}</span></div><div class="bar"><i style="width:${d.length?r/d.length*100:0}%"></i></div></div>`:''}).join('');
+  const w=s.order.filter(i=>i in s.ans&&!right(s,i)).length;
+  $('redo').textContent=st.redo?'Back to all 100':w?`Redo my ${w} wrong`:'No wrong answers yet';$('redo').disabled=!st.redo&&!w;
+  $('fresh').textContent=armed?'Tap again to clear all answers':'Start again, new order';
+  $('grid').innerHTML=s.order.map((i,k)=>`<button data-k="${k}" aria-label="Question ${k+1}${i in s.ans?right(s,i)?', right':', wrong':''}" class="${i in s.ans?right(s,i)?'r':'w':''}${k===s.i?' now':''}">${k+1}</button>`).join('');
+  save()};
+const top=()=>scrollTo(0,0);
+const answer=v=>{const s=cur(),id=s.order[s.i];if(id in s.ans)return;s.ans[id]=v;armed=0;show();$('next').scrollIntoView({block:'nearest'})};
+const next=()=>{const s=cur(),L=s.order.length;armed=0;
+  if(Object.keys(s.ans).length===L){$('topics').previousElementSibling.scrollIntoView();return}
+  let k=s.i;if(k<L-1)k++;else k=s.order.findIndex(i=>!(i in s.ans));
+  s.i=k;show();top()};
+$('bt').onclick=()=>answer(1);$('bf').onclick=()=>answer(0);$('next').onclick=next;
+$('prev').onclick=()=>{const s=cur();if(s.i){s.i--;show();top()}};
+$('grid').onclick=e=>{const b=e.target.closest('button');if(b){cur().i=+b.dataset.k;show();top()}};
+$('redo').onclick=()=>{armed=0;if(st.redo)st.redo=null;else{const s=st.main;st.redo=set(s.order.filter(i=>i in s.ans&&!right(s,i)))}show();top()};
+$('fresh').onclick=()=>{if(!armed){armed=1;show();return}armed=0;st={main:set(Q.map((_,i)=>i)),redo:null};show();top()};
+const start=d=>{let s=d?.st;if(!valid(s))try{s=JSON.parse(localStorage.getItem(KEY))}catch{}
+  st=valid(s)?s:{main:set(Q.map((_,i)=>i)),redo:null};show()};
+let z=1;try{z=+localStorage.getItem(KEY+'-size')||1}catch{}
+const size=d=>{z=Math.min(1.5,Math.max(.8,z+d));document.documentElement.style.setProperty('--z',z);try{localStorage.setItem(KEY+'-size',z)}catch{}};
+$('less').onclick=()=>size(-.1);$('more').onclick=()=>size(.1);size(0);
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({st}));
+if(hot?.ready)hot.ready(start);else start(hot?.data);
+}</script></body></html>
